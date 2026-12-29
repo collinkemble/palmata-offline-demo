@@ -8,9 +8,15 @@ A click-through demo of Palmata, rebuilt as real HTML/CSS. Text stays text and t
 ## Presenting
 Use → to advance and ← to step back. You can mix clicks and arrow keys. → on the last step starts over.
 
+On the New Strategy form, click a field and press any key: the preset value types itself.
+
 | # | Step | Reference |
 |---|------|-----------|
 | 1 | Reports (All Reports) | `reference/01-reports.png` |
+| 2 | New Strategy (from + New Report) | `reference/02-new-strategy.png` |
+| 3 | Brand typed | |
+| 4 | Domain typed | |
+| 5 | Strategy guidance typed | |
 
 ## Hosting (Heroku)
 `server.js`, `package.json` and `Procfile` provide a tiny Node static server with no dependencies.
