@@ -25,10 +25,12 @@ On the New Strategy form, click a field and press any key: the preset value type
 | 11 | Filter panel opens | `reference/06-filters.png` |
 | 12 | runner-community selected: report refreshes to the filtered view (pill, Clear, Filter 1) | `reference/07-filtered-runner-community.png` |
 | 13 | Topics & Prompts (from the left menu) | `reference/08-topics-prompts.png` |
+| 14 | Race-Day Footwear topic (click the top topic) | `reference/09-topic-race-day-1.png` |
+| 15 | Scrolls to the topic's prompts | `reference/09-topic-race-day-2.png` |
 
 ## URLs
 Each screen has its own address, so browser Back/Forward work and you can link straight to a screen:
-`#new-strategy`, `#strategy-overview`, `#report-plans/<plan>` (e.g. `#report-plans/running-model-choice`), `#brand-perception`, `#topics-prompts`.
+`#new-strategy`, `#strategy-overview`, `#report-plans/<plan>` (e.g. `#report-plans/running-model-choice`), `#brand-perception`, `#topics-prompts`, `#topics-prompts/race-day-footwear`.
 
 ## Hosting (Heroku)
 `server.js`, `package.json` and `Procfile` provide a tiny Node static server with no dependencies.

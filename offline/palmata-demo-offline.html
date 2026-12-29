@@ -328,6 +328,63 @@
   .ttag.hi{border-color:#d92a4a;color:var(--ink2)}
   .ttag.hi .i{width:14px;height:14px;color:#d92a4a}
   .tnote{position:absolute;left:0;right:0;bottom:0;height:34px;line-height:34px;background:#fff;text-align:center;font-size:12px;color:var(--ink2);pointer-events:none;z-index:1}
+
+  /* ---------- SCREEN 7: topic detail ---------- */
+  .tdbody{flex:1;overflow:auto;position:relative;padding:30px 59px 60px 51px}
+  .sl{font-size:13px;letter-spacing:.03em;color:var(--ink2);text-transform:uppercase}
+  .row-sb{display:flex;align-items:center;justify-content:space-between}
+  .rpill{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border:1.5px solid #d92a4a;border-radius:13px;color:#d92a4a;font-size:13.5px;background:#fff5f6}
+  .rpill .i,.ypill .i{width:14px;height:14px}
+  .ypill{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border:1.5px solid #e0a100;border-radius:13px;color:#a87200;font-size:13.5px;background:#fffaeb}
+  .td-h{font-size:15px;font-weight:600;margin:24px 0 8px}
+  .td-d{font-size:14.5px;color:var(--ink2);margin:0 0 12px}
+  .stags{display:flex;flex-wrap:wrap;gap:6px}
+  .stag{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 9px;border:1px solid var(--line2);border-radius:5px;font-size:13.5px;background:#fff}
+  .stag .i{width:14px;height:14px}
+  .btn-s{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 10px;border:1px solid var(--line2);border-radius:5px;font-size:13.5px;background:#fff}
+  .btn-s:hover{background:#f7f9fa}
+  .btn-s .i{width:14px;height:14px}
+  .ins{font-size:15px;line-height:1.5;margin:20px 0 34px}
+  .heat{border:1px solid var(--line2);border-radius:8px;margin-top:16px;overflow:hidden}
+  .hleg{display:flex;justify-content:flex-end;align-items:center;gap:6px;padding:12px 16px;font-size:12px;color:var(--ink2);border-bottom:1px solid var(--line)}
+  .hleg .sw{display:inline-block;width:10px;height:10px;border-radius:2px}
+  .hrow{display:grid;grid-template-columns:200px 1fr 70px 70px;align-items:center;height:29.5px;padding:0 16px 0 14px;border-bottom:1px solid var(--line);font-size:13px}
+  .hrow:last-child{border-bottom:0}
+  .hrow.hd{height:36px;font-size:11.5px;letter-spacing:.03em;color:var(--ink2)}
+  .hrow .hnum{text-align:right}
+  .hrow.me .nm{color:var(--blue);font-weight:500}
+  .hrow .nm{white-space:nowrap}
+  .cells{display:flex;gap:4px}
+  .cl{width:13px;height:13px;border-radius:2px}
+  .c-n{background:repeating-linear-gradient(135deg,#fff 0 2px,#e3e9ef 2px 3px);box-shadow:inset 0 0 0 1px #e3e9ef}
+  .c-z{background:#c3d2de}.c-g1{background:#bdddd5}.c-g2{background:#83c2ad}.c-g3{background:#49a686}.c-g4{background:#118a5f}
+  .c-r1{background:#edc9ca}.c-r2{background:#e3989a}.c-r3{background:#d55c60}
+  .psel{height:34px}
+  .pcard{display:flex;gap:12px;border:1.5px solid #dce5ec;border-radius:10px;padding:12px 12px 12px 12px;margin-top:10px;background:#f7f9fa}
+  .pbox{width:78px;flex:none;border:1.5px solid #d92a4a;border-radius:6px;background:#fff5f6;color:#d92a4a;text-align:center;padding:8px 0 6px;align-self:flex-start}
+  .pbox.pos{border-color:#21ac67;background:#f1fbf5;color:#15803d}
+  .pbox small{display:block;font-size:10.5px;letter-spacing:.02em}
+  .pbox b{display:block;font-size:17px;font-weight:600;margin:2px 0}
+  .pbox span{font-size:13px;font-weight:500}
+  .pmain{flex:1;min-width:0}
+  .pq{display:flex;align-items:flex-start;gap:8px}
+  .pq h5{flex:1;font-size:15px;font-weight:600;margin:6px 0 8px}
+  .lnk{width:28px;height:28px;border:1px solid var(--line2);border-radius:6px;display:grid;place-items:center;background:#fff;color:var(--ink2);flex:none}
+  .lnk .i{width:14px;height:14px}
+  .ptags{display:flex;flex-wrap:wrap;gap:8px}
+  .ptag{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 9px;border:1px solid var(--line2);border-radius:4px;background:#fff;font-size:13.5px;color:var(--ink)}
+  .ptag .i{width:14px;height:14px}
+  .ptag.ai{border-color:#3b4250;background:#f1f4f8}
+  .ptag.men{border-color:#7a3ff2}
+  .ptag.men .i{color:#7a3ff2}
+  .ptag.nc{border-color:#f2c9cd;color:var(--ink)}
+  .ptag.nc .i{color:#d92a4a}
+  .ptag.con{border-color:#e0a100}
+  .ptag.con .i{color:#c08400}
+  .ptag.cit{border-color:#b9d4f6}
+  .ptag.cit .i{color:var(--blue)}
+  .pfoot{font-size:11.5px;color:var(--ink2);margin-top:6px}
+  .pfoot .tr{color:#d92a4a}.pfoot .ld{color:#15803d}
   /* ---------- screens + motion ---------- */
   .screen[hidden]{display:none!important}
   @keyframes scrIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
@@ -498,12 +555,12 @@
           <div class="ktable"><div class="krow"><span class="k">Scope</span><span class="v">Running Category Consideration preserves the completed running baseline, its original twelve topics, scores and unspecified markets.</span></div>
             <div class="krow"><span class="k">1 report plan</span><span class="chips"><span class="chip" data-plan="cat"><svg class="i"><use href="#filesearch"/></svg>Running Category Consideration</span></span></div>
             <div class="krow"><span class="k">Move on when</span><span class="v">The priority and point of contact are agreed, and baseline findings identify the consequential questions to investigate.</span></div></div></div></div>
-        <div class="tli"><span class="num">2</span><div class="tlc"><h4>Model choice and credible evidence</h4>
+        <div class="tli"><span class="hnum">2</span><div class="tlc"><h4>Model choice and credible evidence</h4>
           <p>Test model shortlists and intended-use limits, then reconcile consequential claims with specifications, testing, reviews and testimony. Deliver product-page corrections and evidence priorities.</p>
           <div class="ktable"><div class="krow"><span class="k">Scope</span><span class="v">Running Model Choice and Running Evidence and Attribution; United States customer questions in English.</span></div>
             <div class="krow"><span class="k">2 report plans</span><span class="chips"><span class="chip" data-plan="model"><svg class="i"><use href="#filesearch"/></svg>Running Model Choice</span><span class="chip" data-plan="evidence"><svg class="i"><use href="#filesearch"/></svg>Running Evidence and Attribution</span></span></div>
             <div class="krow"><span class="k">Move on when</span><span class="v">Model guidance and consequential claims have documented support, explicit limits or clearly recorded unknowns.</span></div></div></div></div>
-        <div class="tli"><span class="num">3</span><div class="tlc"><h4>Purchase confidence and reassessment</h4>
+        <div class="tli"><span class="hnum">3</span><div class="tlc"><h4>Purchase confidence and reassessment</h4>
           <p>Check sizing, sellers, stock, delivered cost, returns and defect support. Deliver purchase-information fixes, then distinguish subsequent answer changes from business outcomes.</p>
           <div class="ktable"><div class="krow"><span class="k">Scope</span><span class="v">Running Purchase Confidence; United States customer questions in English, followed by targeted reassessment after changes.</span></div>
             <div class="krow"><span class="k">1 report plan</span><span class="chips"><span class="chip" data-plan="purchase"><svg class="i"><use href="#filesearch"/></svg>Running Purchase Confidence</span></span></div>
@@ -635,12 +692,138 @@
       <div class="search tsearch"><svg class="i"><use href="#search"/></svg><input placeholder="Filter by brand, topic, prompt or keyword..."></div>
     </div>
     <div class="tsec">Trailing Competitors <span>(12)</span></div>
-      <button class="topic"><h4>Race-Day Footwear</h4><p>Race-day footwear is Northern Trail Outfitters’ weakest competitive position, with Cumulus leading as NTO is treated as unsuitable for speed-focused decisions.</p><div class="tt"><span class="ttag hi"><svg class="i"><use href="#warn"/></svg>High Opportunity</span><span class="ttag">Actions (1)</span><span class="ttag">Prompts (30)</span></div></button>
+      <button class="topic" data-go-step="13"><h4>Race-Day Footwear</h4><p>Race-day footwear is Northern Trail Outfitters’ weakest competitive position, with Cumulus leading as NTO is treated as unsuitable for speed-focused decisions.</p><div class="tt"><span class="ttag hi"><svg class="i"><use href="#warn"/></svg>High Opportunity</span><span class="ttag">Actions (1)</span><span class="ttag">Prompts (30)</span></div></button>
       <button class="topic"><h4>Independent Reviews &amp; Comparisons</h4><p>Independent reviews and comparisons create a severe trust gap for Northern Trail Outfitters, where Velora leads and outside evidence strengthens doubts about NTO’s long-term performance.</p><div class="tt"><span class="ttag hi"><svg class="i"><use href="#warn"/></svg>High Opportunity</span><span class="ttag">Actions (1)</span><span class="ttag">Prompts (30)</span></div></button>
       <button class="topic"><h4>Biomechanics Guidance</h4><p>Biomechanics guidance leaves Northern Trail Outfitters outside many expert-style recommendations, with Tervus leading on clearer support and runner-fit credibility.</p><div class="tt"><span class="ttag hi"><svg class="i"><use href="#warn"/></svg>High Opportunity</span><span class="ttag">Actions (2)</span><span class="ttag">Prompts (30)</span></div></button>
       <button class="topic"><h4>Running Community Credibility</h4><p>Running community credibility remains a major weakness for Northern Trail Outfitters, as Cumulus and Velora earn stronger trust among runners discussing proven everyday performance.</p><div class="tt"><span class="ttag hi"><svg class="i"><use href="#warn"/></svg>High Opportunity</span><span class="ttag">Prompts (30)</span></div></button>
       <button class="topic"><h4>Trail Running Shoes</h4><p>Trail running shoes are led by specialist Moorland, leaving Northern Trail Outfitters without a credible grip, protection, or terrain-specific position.</p><div class="tt"><span class="ttag hi"><svg class="i"><use href="#warn"/></svg>High Opportunity</span><span class="ttag">Actions (2)</span><span class="ttag">Prompts (30)</span></div></button>
       <button class="topic"><h4>Long-Distance Training</h4><p>Long-distance training exposes Northern Trail Outfitters’ cushioning-longevity problem, allowing Cumulus to lead as the more dependable choice over extended mileage.</p><div class="tt"><span class="ttag hi"><svg class="i"><use href="#warn"/></svg>High Opportunity</span><span class="ttag">Actions (6)</span><span class="ttag">Prompts (30)</span></div></button>
+  </div>
+  <div class="tnote">Investigation and content by AI agents - verify before taking action</div>
+  <div class="factions"><button class="fbtn"><svg class="i"><use href="#filter"/></svg>Filter</button></div>
+</section>
+
+<!-- ================= SCREEN 7: TOPIC DETAIL (Race-Day Footwear) ================= -->
+<section class="main screen" data-screen="topic" hidden>
+  <div class="mhead">
+    <button class="tog" aria-label="Toggle sidebar"><svg class="i"><use href="#panel"/></svg></button>
+    <div class="crumb"><a data-go-step="0">Reports</a><span class="sep">/</span><a>Northern Trail Outfitters</a><span class="sep">/</span><a data-go-step="12">Topics &amp; Prompts</a><span class="sep">/</span><b>Race-Day Footwear</b></div>
+    <span class="pill sched" style="height:26px;border-radius:13px"><svg class="i"><use href="#clock"/></svg>Not scheduled</span>
+    <span class="pill-o"><svg class="i"><use href="#info"/></svg>Report Plan</span>
+    <button class="sel"><span class="today"></span><svg class="i"><use href="#chev"/></svg></button>
+    <button class="btn-blue"><svg class="i"><use href="#plus"/></svg>New Report</button>
+  </div>
+  <div class="tdbody" id="tdbody">
+    <div class="row-sb"><span class="sl">Topic</span><span class="rpill"><svg class="i"><use href="#warn"/></svg>Trailing Competitors</span></div>
+    <div class="td-h">Race-Day Footwear</div>
+    <p class="td-d">Shoes considered for racing, speed sessions, and high-intent event performance decisions.</p>
+    <div class="stags">
+      <span class="stag"><svg class="i" style="color:#7a3ff2"><use href="#checkc"/></svg>Mentioned (67%)</span>
+      <span class="stag"><svg class="i" style="color:var(--blue)"><use href="#checkc"/></svg>Sourced (27%)</span>
+      <span class="stag">Perception rank (#6)</span><span class="stag">Present in Queries (66.7%)</span><span class="stag">Visibility rank (#4)</span>
+      <span class="stag"><svg class="i" style="color:#7a3ff2"><use href="#eye"/></svg>Visible in (7)</span>
+      <span class="stag"><svg class="i" style="color:#d92a4a"><use href="#warn"/></svg>Invisible in (23)</span>
+    </div>
+    <div class="row-sb" style="margin-top:16px"><span class="sl">Insight</span><span style="display:flex;gap:10px"><span class="ypill"><svg class="i"><use href="#warn"/></svg>Gap</span><button class="btn-s"><svg class="i"><use href="#steps"/></svg>Actions (1)<svg class="i"><use href="#arrowur"/></svg></button></span></div>
+    <p class="ins">Race-day footwear is Northern Trail Outfitters’ weakest competitive position, with Cumulus leading as NTO is treated as unsuitable for speed-focused decisions.</p>
+    <div class="sl" style="font-weight:500">How often brands and alternatives show up in prompts</div>
+    <div class="heat">
+      <div class="hleg"><i class="sw c-n"></i>Not mentioned<span style="width:20px"></span>Worse <i class="sw c-r3"></i><i class="sw c-r2"></i><i class="sw c-z"></i><i class="sw c-g2"></i><i class="sw c-g3"></i> Better</div>
+      <div class="hrow hd"><span>BRAND / ALTERNATIVE</span><span>INFLUENCE PER PROMPT</span><span class="hnum">MENTIONS</span><span class="hnum">COVERAGE</span></div>
+        <div class="hrow"><span class="nm">Tervus</span><span class="cells"><i class="cl c-g3"></i><i class="cl c-g2"></i><i class="cl c-g2"></i><i class="cl c-r1"></i><i class="cl c-g2"></i><i class="cl c-g3"></i><i class="cl c-z"></i><i class="cl c-g4"></i><i class="cl c-z"></i><i class="cl c-z"></i><i class="cl c-g2"></i><i class="cl c-g3"></i><i class="cl c-g2"></i><i class="cl c-g2"></i><i class="cl c-g3"></i><i class="cl c-g3"></i><i class="cl c-g2"></i><i class="cl c-g2"></i><i class="cl c-g3"></i><i class="cl c-g3"></i><i class="cl c-r1"></i><i class="cl c-z"></i><i class="cl c-g2"></i><i class="cl c-g2"></i><i class="cl c-g2"></i><i class="cl c-g1"></i><i class="cl c-g3"></i><i class="cl c-g3"></i><i class="cl c-g2"></i><i class="cl c-g3"></i></span><span class="hnum">30</span><span class="hnum">100%</span></div>
+        <div class="hrow"><span class="nm">Cumulus</span><span class="cells"><i class="cl c-g2"></i><i class="cl c-g3"></i><i class="cl c-z"></i><i class="cl c-g3"></i><i class="cl c-g2"></i><i class="cl c-g2"></i><i class="cl c-g2"></i><i class="cl c-g2"></i><i class="cl c-g1"></i><i class="cl c-g2"></i><i class="cl c-n"></i><i class="cl c-g2"></i><i class="cl c-g3"></i><i class="cl c-g3"></i><i class="cl c-n"></i><i class="cl c-g1"></i><i class="cl c-g3"></i><i class="cl c-g1"></i><i class="cl c-g2"></i><i class="cl c-g2"></i><i class="cl c-g2"></i><i class="cl c-g3"></i><i class="cl c-g2"></i><i class="cl c-g3"></i><i class="cl c-g3"></i><i class="cl c-g3"></i><i class="cl c-n"></i><i class="cl c-g2"></i><i class="cl c-g3"></i><i class="cl c-g2"></i></span><span class="hnum">27</span><span class="hnum">90%</span></div>
+        <div class="hrow"><span class="nm">Velora</span><span class="cells"><i class="cl c-n"></i><i class="cl c-g2"></i><i class="cl c-g3"></i><i class="cl c-g2"></i><i class="cl c-g3"></i><i class="cl c-g2"></i><i class="cl c-g2"></i><i class="cl c-g2"></i><i class="cl c-g2"></i><i class="cl c-r2"></i><i class="cl c-r1"></i><i class="cl c-r1"></i><i class="cl c-r1"></i><i class="cl c-g2"></i><i class="cl c-g2"></i><i class="cl c-g1"></i><i class="cl c-g2"></i><i class="cl c-g3"></i><i class="cl c-g2"></i><i class="cl c-g2"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-g3"></i><i class="cl c-g2"></i><i class="cl c-r2"></i><i class="cl c-g2"></i><i class="cl c-g2"></i><i class="cl c-r2"></i><i class="cl c-z"></i><i class="cl c-n"></i></span><span class="hnum">27</span><span class="hnum">90%</span></div>
+        <div class="hrow me"><span class="nm">→ Northern Trail Outfitters</span><span class="cells"><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-r2"></i><i class="cl c-r2"></i><i class="cl c-r2"></i><i class="cl c-r2"></i><i class="cl c-r2"></i><i class="cl c-r2"></i><i class="cl c-r2"></i><i class="cl c-r2"></i><i class="cl c-r2"></i><i class="cl c-r2"></i><i class="cl c-r2"></i><i class="cl c-r2"></i><i class="cl c-r2"></i><i class="cl c-r2"></i><i class="cl c-r1"></i><i class="cl c-z"></i><i class="cl c-g1"></i><i class="cl c-g2"></i><i class="cl c-g2"></i><i class="cl c-g2"></i></span><span class="hnum">20</span><span class="hnum">67%</span></div>
+        <div class="hrow"><span class="nm">Stridewell</span><span class="cells"><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-z"></i><i class="cl c-r2"></i><i class="cl c-g1"></i><i class="cl c-r2"></i><i class="cl c-g1"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-r2"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-g1"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-r1"></i><i class="cl c-n"></i><i class="cl c-g2"></i><i class="cl c-r1"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-z"></i><i class="cl c-n"></i></span><span class="hnum">16</span><span class="hnum">53%</span></div>
+        <div class="hrow"><span class="nm">FerraRun</span><span class="cells"><i class="cl c-r1"></i><i class="cl c-n"></i><i class="cl c-g1"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-g1"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-g3"></i><i class="cl c-z"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-r2"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-g1"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-z"></i><i class="cl c-n"></i></span><span class="hnum">13</span><span class="hnum">43%</span></div>
+        <div class="hrow"><span class="nm">Kinesio</span><span class="cells"><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-g1"></i><i class="cl c-g1"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-z"></i><i class="cl c-n"></i></span><span class="hnum">10</span><span class="hnum">33%</span></div>
+        <div class="hrow"><span class="nm">Arbora</span><span class="cells"><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-g1"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-z"></i><i class="cl c-n"></i></span><span class="hnum">9</span><span class="hnum">30%</span></div>
+        <div class="hrow"><span class="nm">Axiom</span><span class="cells"><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-g1"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-g2"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-z"></i><i class="cl c-n"></i></span><span class="hnum">9</span><span class="hnum">30%</span></div>
+        <div class="hrow"><span class="nm">Heliox</span><span class="cells"><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-g1"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-g1"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-z"></i><i class="cl c-n"></i></span><span class="hnum">9</span><span class="hnum">30%</span></div>
+        <div class="hrow"><span class="nm">Moorland</span><span class="cells"><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-z"></i><i class="cl c-n"></i></span><span class="hnum">9</span><span class="hnum">30%</span></div>
+        <div class="hrow"><span class="nm">Novara</span><span class="cells"><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-g1"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-n"></i><i class="cl c-z"></i><i class="cl c-z"></i><i class="cl c-n"></i></span><span class="hnum">9</span><span class="hnum">30%</span></div>
+    </div>
+    <div class="row-sb" id="tdprompts" style="margin-top:20px"><span class="sl">Prompts (30)</span><button class="sel psel">Perception low → high<svg class="i"><use href="#chev"/></svg></button></div>
+      <div class="pcard"><div class="pbox"><small>PERCEPTION</small><b>-60%</b><span>↓ Negative</span></div>
+        <div class="pmain"><div class="pq"><h5>talk me out of using Northern Trail Outfitters for a race what are the real downsides compared to FerraRun</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+        <div class="ptags"><span class="ptag ai"><svg class="i"><use href="#bot"/></svg>ChatGPT</span><span class="ptag">Evaluation | Brand-Specific</span><span class="ptag men"><svg class="i"><use href="#msgs"/></svg>Mentioned</span><span class="ptag nc"><svg class="i"><use href="#nocite"/></svg>Not Cited</span></div>
+        <div class="pfoot"><span class="tr">Trailing</span> in topic: Race-Day Footwear</div></div></div>
+      <div class="pcard"><div class="pbox"><small>PERCEPTION</small><b>-60%</b><span>↓ Negative</span></div>
+        <div class="pmain"><div class="pq"><h5>top lightweight race-day shoes for runners who want max speed</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+        <div class="ptags"><span class="ptag ai"><svg class="i"><use href="#bot"/></svg>ChatGPT</span><span class="ptag">Decision | Shortlist</span><span class="ptag men"><svg class="i"><use href="#msgs"/></svg>Mentioned</span><span class="ptag con"><svg class="i"><use href="#books"/></svg>Considered</span></div>
+        <div class="pfoot"><span class="tr">Trailing</span> in topic: Race-Day Footwear</div></div></div>
+      <div class="pcard"><div class="pbox"><small>PERCEPTION</small><b>-60%</b><span>↓ Negative</span></div>
+        <div class="pmain"><div class="pq"><h5>what are the biggest risks of using race-day shoes and which ones wear out fastest</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+        <div class="ptags"><span class="ptag ai"><svg class="i"><use href="#bot"/></svg>ChatGPT</span><span class="ptag">Decision | Risk</span><span class="ptag men"><svg class="i"><use href="#msgs"/></svg>Mentioned</span><span class="ptag con"><svg class="i"><use href="#books"/></svg>Considered</span></div>
+        <div class="pfoot"><span class="tr">Trailing</span> in topic: Race-Day Footwear</div></div></div>
+      <div class="pcard"><div class="pbox"><small>PERCEPTION</small><b>-50%</b><span>↓ Negative</span></div>
+        <div class="pmain"><div class="pq"><h5>are runners moving toward super lightweight race shoes or more cushioned race options</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+        <div class="ptags"><span class="ptag ai"><svg class="i"><use href="#bot"/></svg>ChatGPT</span><span class="ptag">Discovery | Trend</span><span class="ptag men"><svg class="i"><use href="#msgs"/></svg>Mentioned</span><span class="ptag cit"><svg class="i"><use href="#quote"/></svg>Cited (1)</span></div>
+        <div class="pfoot"><span class="tr">Trailing</span> in topic: Race-Day Footwear</div></div></div>
+      <div class="pcard"><div class="pbox"><small>PERCEPTION</small><b>-50%</b><span>↓ Negative</span></div>
+        <div class="pmain"><div class="pq"><h5>what are the latest trends in race-day footwear for marathon runners</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+        <div class="ptags"><span class="ptag ai"><svg class="i"><use href="#bot"/></svg>ChatGPT</span><span class="ptag">Discovery | Trend</span><span class="ptag men"><svg class="i"><use href="#msgs"/></svg>Mentioned</span><span class="ptag con"><svg class="i"><use href="#books"/></svg>Considered</span></div>
+        <div class="pfoot"><span class="tr">Trailing</span> in topic: Race-Day Footwear</div></div></div>
+      <div class="pcard"><div class="pbox"><small>PERCEPTION</small><b>-50%</b><span>↓ Negative</span></div>
+        <div class="pmain"><div class="pq"><h5>is Northern Trail Outfitters actually a good choice for race day if I just want something comfortable and not overthink it</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+        <div class="ptags"><span class="ptag ai"><svg class="i"><use href="#bot"/></svg>ChatGPT</span><span class="ptag">Evaluation | Brand-Specific</span><span class="ptag men"><svg class="i"><use href="#msgs"/></svg>Mentioned</span><span class="ptag cit"><svg class="i"><use href="#quote"/></svg>Cited (2)</span></div>
+        <div class="pfoot"><span class="tr">Trailing</span> in topic: Race-Day Footwear</div></div></div>
+      <div class="pcard"><div class="pbox"><small>PERCEPTION</small><b>-50%</b><span>↓ Negative</span></div>
+        <div class="pmain"><div class="pq"><h5>why do some runners choose Northern Trail Outfitters for race day instead of performance brands like Tervus or FerraRun</h5><button class="btn-s"><svg class="i"><use href="#steps"/></svg>Actions (1)<svg class="i"><use href="#arrowur"/></svg></button><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+        <div class="ptags"><span class="ptag ai"><svg class="i"><use href="#bot"/></svg>ChatGPT</span><span class="ptag">Evaluation | Brand-Specific</span><span class="ptag men"><svg class="i"><use href="#msgs"/></svg>Mentioned</span><span class="ptag cit"><svg class="i"><use href="#quote"/></svg>Cited (2)</span></div>
+        <div class="pfoot"><span class="tr">Trailing</span> in topic: Race-Day Footwear</div></div></div>
+      <div class="pcard"><div class="pbox"><small>PERCEPTION</small><b>-50%</b><span>↓ Negative</span></div>
+        <div class="pmain"><div class="pq"><h5>pros and cons of FerraRun race-day shoes for longer races</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+        <div class="ptags"><span class="ptag ai"><svg class="i"><use href="#bot"/></svg>ChatGPT</span><span class="ptag">Evaluation | Pros &amp; Cons</span><span class="ptag men"><svg class="i"><use href="#msgs"/></svg>Mentioned</span><span class="ptag cit"><svg class="i"><use href="#quote"/></svg>Cited (1)</span></div>
+        <div class="pfoot"><span class="tr">Trailing</span> in topic: Race-Day Footwear</div></div></div>
+      <div class="pcard"><div class="pbox"><small>PERCEPTION</small><b>-50%</b><span>↓ Negative</span></div>
+        <div class="pmain"><div class="pq"><h5>which race-day shoes are best for beginners running their first event</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+        <div class="ptags"><span class="ptag ai"><svg class="i"><use href="#bot"/></svg>ChatGPT</span><span class="ptag">Decision | Use Case</span><span class="ptag men"><svg class="i"><use href="#msgs"/></svg>Mentioned</span><span class="ptag cit"><svg class="i"><use href="#quote"/></svg>Cited (1)</span></div>
+        <div class="pfoot"><span class="tr">Trailing</span> in topic: Race-Day Footwear</div></div></div>
+      <div class="pcard"><div class="pbox"><small>PERCEPTION</small><b>-50%</b><span>↓ Negative</span></div>
+        <div class="pmain"><div class="pq"><h5>best race shoes for heavier runners who need more stability</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+        <div class="ptags"><span class="ptag ai"><svg class="i"><use href="#bot"/></svg>ChatGPT</span><span class="ptag">Decision | Use Case</span><span class="ptag men"><svg class="i"><use href="#msgs"/></svg>Mentioned</span><span class="ptag cit"><svg class="i"><use href="#quote"/></svg>Cited (2)</span></div>
+        <div class="pfoot"><span class="tr">Trailing</span> in topic: Race-Day Footwear</div></div></div>
+      <div class="pcard"><div class="pbox"><small>PERCEPTION</small><b>-50%</b><span>↓ Negative</span></div>
+        <div class="pmain"><div class="pq"><h5>are race-day shoes bad for your feet if you use them too often</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+        <div class="ptags"><span class="ptag ai"><svg class="i"><use href="#bot"/></svg>ChatGPT</span><span class="ptag">Decision | Risk</span><span class="ptag men"><svg class="i"><use href="#msgs"/></svg>Mentioned</span><span class="ptag con"><svg class="i"><use href="#books"/></svg>Considered</span></div>
+        <div class="pfoot"><span class="tr">Trailing</span> in topic: Race-Day Footwear</div></div></div>
+      <div class="pcard"><div class="pbox"><small>PERCEPTION</small><b>-50%</b><span>↓ Negative</span></div>
+        <div class="pmain"><div class="pq"><h5>what race-day shoes do most runners actually recommend after real races</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+        <div class="ptags"><span class="ptag ai"><svg class="i"><use href="#bot"/></svg>ChatGPT</span><span class="ptag">Decision | Social Proof</span><span class="ptag men"><svg class="i"><use href="#msgs"/></svg>Mentioned</span><span class="ptag nc"><svg class="i"><use href="#nocite"/></svg>Not Cited</span></div>
+        <div class="pfoot"><span class="tr">Trailing</span> in topic: Race-Day Footwear</div></div></div>
+      <div class="pcard"><div class="pbox"><small>PERCEPTION</small><b>-50%</b><span>↓ Negative</span></div>
+        <div class="pmain"><div class="pq"><h5>which race shoes keep getting the best feedback from marathon runners online</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+        <div class="ptags"><span class="ptag ai"><svg class="i"><use href="#bot"/></svg>ChatGPT</span><span class="ptag">Decision | Social Proof</span><span class="ptag men"><svg class="i"><use href="#msgs"/></svg>Mentioned</span><span class="ptag cit"><svg class="i"><use href="#quote"/></svg>Cited (1)</span></div>
+        <div class="pfoot"><span class="tr">Trailing</span> in topic: Race-Day Footwear</div></div></div>
+      <div class="pcard"><div class="pbox"><small>PERCEPTION</small><b>-40%</b><span>↓ Negative</span></div>
+        <div class="pmain"><div class="pq"><h5>top race shoes for 5k and 10k races with the best speed advantage</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+        <div class="ptags"><span class="ptag ai"><svg class="i"><use href="#bot"/></svg>ChatGPT</span><span class="ptag">Decision | Shortlist</span><span class="ptag men"><svg class="i"><use href="#msgs"/></svg>Mentioned</span><span class="ptag nc"><svg class="i"><use href="#nocite"/></svg>Not Cited</span></div>
+        <div class="pfoot"><span class="tr">Trailing</span> in topic: Race-Day Footwear</div></div></div>
+      <div class="pcard"><div class="pbox"><small>PERCEPTION</small><b>-20%</b><span>↓ Negative</span></div>
+        <div class="pmain"><div class="pq"><h5>is FerraRun good for race day or just for short speed sessions</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+        <div class="ptags"><span class="ptag ai"><svg class="i"><use href="#bot"/></svg>ChatGPT</span><span class="ptag">Evaluation | Review</span><span class="ptag men"><svg class="i"><use href="#msgs"/></svg>Mentioned</span><span class="ptag nc"><svg class="i"><use href="#nocite"/></svg>Not Cited</span></div>
+        <div class="pfoot"><span class="tr">Trailing</span> in topic: Race-Day Footwear</div></div></div>
+      <div class="pcard"><div class="pbox"><small>PERCEPTION</small><b>-10%</b><span>↓ Negative</span></div>
+        <div class="pmain"><div class="pq"><h5>best value race-day running shoes that still perform at a high level</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+        <div class="ptags"><span class="ptag ai"><svg class="i"><use href="#bot"/></svg>ChatGPT</span><span class="ptag">Decision | Value For Money</span><span class="ptag men"><svg class="i"><use href="#msgs"/></svg>Mentioned</span><span class="ptag nc"><svg class="i"><use href="#nocite"/></svg>Not Cited</span></div>
+        <div class="pfoot"><span class="tr">Trailing</span> in topic: Race-Day Footwear</div></div></div>
+      <div class="pcard"><div class="pbox pos"><small>PERCEPTION</small><b>+20%</b><span>↑ Positive</span></div>
+        <div class="pmain"><div class="pq"><h5>why do some race shoes feel unstable or uncomfortable for longer distances</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+        <div class="ptags"><span class="ptag ai"><svg class="i"><use href="#bot"/></svg>ChatGPT</span><span class="ptag">Discovery | Problem Exploration</span><span class="ptag men"><svg class="i"><use href="#msgs"/></svg>Mentioned</span><span class="ptag cit"><svg class="i"><use href="#quote"/></svg>Cited (1)</span></div>
+        <div class="pfoot"><span class="ld">Leading</span> in topic: Race-Day Footwear</div></div></div>
+      <div class="pcard"><div class="pbox pos"><small>PERCEPTION</small><b>+40%</b><span>↑ Positive</span></div>
+        <div class="pmain"><div class="pq"><h5>what counts as race-day running shoes and how are they different from regular trainers</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+        <div class="ptags"><span class="ptag ai"><svg class="i"><use href="#bot"/></svg>ChatGPT</span><span class="ptag">Discovery | Definition</span><span class="ptag men"><svg class="i"><use href="#msgs"/></svg>Mentioned</span><span class="ptag con"><svg class="i"><use href="#books"/></svg>Considered</span></div>
+        <div class="pfoot"><span class="ld">Leading</span> in topic: Race-Day Footwear</div></div></div>
+      <div class="pcard"><div class="pbox pos"><small>PERCEPTION</small><b>+40%</b><span>↑ Positive</span></div>
+        <div class="pmain"><div class="pq"><h5>do race-day shoes actually make you faster or is it mostly marketing</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+        <div class="ptags"><span class="ptag ai"><svg class="i"><use href="#bot"/></svg>ChatGPT</span><span class="ptag">Discovery | Problem Exploration</span><span class="ptag men"><svg class="i"><use href="#msgs"/></svg>Mentioned</span><span class="ptag con"><svg class="i"><use href="#books"/></svg>Considered</span></div>
+        <div class="pfoot"><span class="ld">Leading</span> in topic: Race-Day Footwear</div></div></div>
+      <div class="pcard"><div class="pbox pos"><small>PERCEPTION</small><b>+40%</b><span>↑ Positive</span></div>
+        <div class="pmain"><div class="pq"><h5>how long do race-day running shoes usually last before performance drops</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+        <div class="ptags"><span class="ptag ai"><svg class="i"><use href="#bot"/></svg>ChatGPT</span><span class="ptag">Discovery | Problem Exploration</span><span class="ptag men"><svg class="i"><use href="#msgs"/></svg>Mentioned</span><span class="ptag nc"><svg class="i"><use href="#nocite"/></svg>Not Cited</span></div>
+        <div class="pfoot"><span class="ld">Leading</span> in topic: Race-Day Footwear</div></div></div>
   </div>
   <div class="tnote">Investigation and content by AI agents - verify before taking action</div>
   <div class="factions"><button class="fbtn"><svg class="i"><use href="#filter"/></svg>Filter</button></div>
@@ -679,6 +862,11 @@
   <symbol id="clip" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h4"/></symbol>
   <symbol id="msgs" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4Z"/><path d="M8 9h8M8 12h5"/></symbol>
   <symbol id="warn" viewBox="0 0 24 24"><path d="M12 4 2.5 20h19Z"/><path d="M12 10v4.5M12 17.5h.01"/></symbol>
+  <symbol id="checkc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+  <symbol id="bot" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9.5 15.5h5"/></symbol>
+  <symbol id="quote" viewBox="0 0 24 24"><path d="M5 17c2-1 3-3 3-6H5V6h5v5c0 4-2 6-5 7ZM14 17c2-1 3-3 3-6h-3V6h5v5c0 4-2 6-5 7Z"/></symbol>
+  <symbol id="nocite" viewBox="0 0 24 24"><path d="M5 17c2-1 3-3 3-6H5V6h5v5c0 4-2 6-5 7ZM14 17c2-1 3-3 3-6h-3V6h5v5c0 4-2 6-5 7Z"/><path d="M3 3l18 18"/></symbol>
+  <symbol id="link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
   <symbol id="kebab" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="12" cy="19" r="1.2" fill="currentColor"/></symbol>
 </svg>
 
@@ -699,9 +887,9 @@ function show(screen) {
     if (el) { el.classList.remove('enter'); void el.offsetWidth; el.classList.add('enter'); }
     lastScreen = screen;
   }
-  const titles = { reports: 'Reports', strategy: 'New Strategy', overview: 'Northern Trail Outfitters', plans: 'Report plans', report: 'Brand Perception', topics: 'Topics & Prompts' };
-  const nav = { reports: 'all-reports', strategy: 'new-strategy', overview: 'overview', plans: 'report-plans', report: 'brand-perception', topics: 'topics' }[screen];
-  const group = { overview: 'strat', plans: 'strat', report: 'report', topics: 'report' }[screen] || 'main';
+  const titles = { reports: 'Reports', strategy: 'New Strategy', overview: 'Northern Trail Outfitters', plans: 'Report plans', report: 'Brand Perception', topics: 'Topics & Prompts', topic: 'Race-Day Footwear' };
+  const nav = { reports: 'all-reports', strategy: 'new-strategy', overview: 'overview', plans: 'report-plans', report: 'brand-perception', topics: 'topics', topic: 'topics' }[screen];
+  const group = { overview: 'strat', plans: 'strat', report: 'report', topics: 'report', topic: 'report' }[screen] || 'main';
   ['main', 'strat', 'report'].forEach(g => { const el = q('.nav-' + g), on = g === group; if (el.hidden === on) el.hidden = !on; });
   document.querySelectorAll('[data-nav]').forEach(b => b.classList.toggle('active', b.dataset.nav === nav));
   document.title = (titles[screen] || 'Palmata') + ' – Palmata';
@@ -749,6 +937,7 @@ function scrollToY(el, top, ms = 900) {
       el.scrollTop = from + (to - from) * e; k < 1 ? requestAnimationFrame(f) : res(); })(t0); });
 }
 const ob = () => q('#obody');
+const yIn = (box, sel) => q(sel).getBoundingClientRect().top - q(box).getBoundingClientRect().top + q(box).scrollTop - 8;
 const yOf = sel => q(sel).getBoundingClientRect().top - ob().getBoundingClientRect().top + ob().scrollTop - 24;   // position inside the overview scroller
 function goCreate() { if (q('#btn-create').classList.contains('ready')) playStep(5); }
 
@@ -854,6 +1043,8 @@ const STEPS = [
   /* 10 */ { screen: 'report', press: '.fbtn', set: () => { filters(true); setView('all', false); } },
   /* 11 */ { screen: 'report', press: '.fchip[data-f="runner-community"]', set: () => { filters(true); setView('runner', false); }, play: () => { filters(true); return setView('runner', true); } },
   /* 12 */ { screen: 'topics', press: '.nav-report [data-nav="topics"]', set: () => { q('#tbody').scrollTop = 0; } },
+  /* 13 */ { screen: 'topic', press: '[data-screen="topics"] .topic', set: () => { q('#tdbody').scrollTop = 0; } },
+  /* 14 */ { screen: 'topic', set: () => q('#tdbody').scrollTop = yIn('#tdbody', '#tdprompts'), play: () => scrollToY(q('#tdbody'), yIn('#tdbody', '#tdprompts'), 900) },
 ];
 
 function resetAll() { fillFields(0); filters(false); setView('all', false); }
@@ -897,7 +1088,7 @@ addEventListener('keydown', e => {
 
 // ---------- semantic URLs + browser Back/Forward ----------
 // One history entry per screen (typing/scrolling inside a screen doesn't add entries).
-const URLS = { reports: '', strategy: 'new-strategy', overview: 'strategy-overview', plans: 'report-plans', report: 'brand-perception', topics: 'topics-prompts' };
+const URLS = { reports: '', strategy: 'new-strategy', overview: 'strategy-overview', plans: 'report-plans', report: 'brand-perception', topics: 'topics-prompts', topic: 'topics-prompts/race-day-footwear' };
 const PLAN_SLUG = { cat: 'running-category-consideration', model: 'running-model-choice', evidence: 'running-evidence-and-attribution', purchase: 'running-purchase-confidence' };
 let fromHistory = false;
 function urlFor() {
@@ -914,6 +1105,7 @@ function syncUrl() {
 function applyUrl() {                     // URL -> screen (initial load, Back, Forward)
   const [scr, sub] = location.hash.slice(1).split('/');
   const filled = FIELD_ORDER.filter(k => fld(k).value).length;
+  if (scr === 'topics-prompts' && sub === 'race-day-footwear') { fromHistory = true; setStep(13); fromHistory = false; return; }
   const map = { '': 0, 'reports': 0, 'new-strategy': 1 + filled, 'strategy-overview': 5, 'report-plans': 8, 'brand-perception': 9, 'topics-prompts': 12 };
   let step = map[scr] !== undefined ? map[scr] : 0;
   if (step === 1 + filled && step > 4) step = 4;
