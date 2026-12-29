@@ -1,0 +1,13 @@
+{
+  "name": "palmata-offline-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Click-through demo of Palmata, rebuilt as HTML/CSS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}
