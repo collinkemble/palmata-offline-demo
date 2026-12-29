@@ -273,6 +273,27 @@
   .rfoot{text-align:center;font-size:12px;color:var(--ink2)}
   .fbtn{position:absolute;right:20px;bottom:20px;display:flex;align-items:center;gap:6px;height:34px;padding:0 12px;border-radius:7px;background:var(--blue);color:#fff;font-size:14px;z-index:2;box-shadow:0 2px 8px rgba(23,112,229,.3)}
   .fbtn .i{width:14px;height:14px}
+
+  /* filter panel */
+  .fpanel{position:absolute;right:20px;top:340px;width:418px;background:#fff;border:1px solid var(--line2);border-radius:10px;
+          box-shadow:0 10px 30px rgba(29,33,41,.12);padding:14px 18px 16px;z-index:4;animation:fpIn .22s cubic-bezier(.2,.7,.2,1);transform-origin:bottom right}
+  .fpanel[hidden]{display:none}
+  @keyframes fpIn{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
+  .fp-head{display:flex;align-items:center;justify-content:space-between}
+  .fp-x{width:24px;height:24px;display:grid;place-items:center;border-radius:5px;color:var(--ink2)}
+  .fp-x:hover{background:#eceff3}
+  .flab{display:flex;align-items:center;gap:5px;font-size:12px;font-weight:600;letter-spacing:.05em;color:var(--ink2);margin:12px 0 8px}
+  .flab .i{width:12px;height:12px}
+  .fp-row{display:flex;align-items:center;gap:12px;margin-top:12px}
+  .fp-row .sel{height:34px;font-size:13.5px}
+  .fgrp{display:flex;flex-wrap:wrap;gap:7px 8px}
+  .fgrp.inline{align-items:center;margin-top:12px}
+  .fgrp.inline .flab{margin:0 6px 0 0}
+  .fchip{height:26px;padding:0 9px;border:1px solid var(--line2);border-radius:13px;font-size:13px;color:var(--ink);background:#fff;transition:background .15s,border-color .15s,color .15s}
+  .fchip:hover{background:#f1f3f6}
+  .fchip.on{background:#e7f2fd;border-color:var(--blue);color:var(--blue)}
+  .addf{margin-top:12px;height:28px;padding:0 9px;border:1px solid var(--line2);border-radius:6px;font-size:13px;background:#fff}
+  .addf:hover{background:#f1f3f6}
   /* ---------- screens + motion ---------- */
   .screen[hidden]{display:none!important}
   @keyframes scrIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
@@ -607,7 +628,13 @@
       </div>
     </div>
   </div>
-  <button class="fbtn"><svg class="i"><use href="#filter"/></svg>Filter</button>
+  <div class="fpanel" id="fpanel" hidden>
+    <div class="fp-head"><span class="flab" style="margin:0">METRICS <svg class="i"><use href="#info"/></svg></span><button class="fp-x" data-go-step="9" aria-label="Close"><svg class="i"><use href="#x"/></svg></button></div>
+    <div class="fp-row"><button class="sel" style="flex:1;min-width:0;justify-content:space-between"><span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Include direct brand mentions +1 more</span><svg class="i"><use href="#chev"/></svg></button><span class="ck"><span class="box"></span>Global<svg class="i"><use href="#info"/></svg></span></div>
+    <div class="fgrp inline"><span class="flab">BUYER STAGE</span><button class="fchip" data-f="discovery">discovery</button><button class="fchip" data-f="evaluation">evaluation</button><button class="fchip" data-f="decision">decision</button></div><div class="flab">DECISION CRITERION</div><div class="fgrp"><button class="fchip" data-f="comfort-fit">comfort-fit</button><button class="fchip" data-f="durability-lifespan">durability-lifespan</button><button class="fchip" data-f="speed-responsiveness">speed-responsiveness</button><button class="fchip" data-f="stability-injury">stability-injury</button><button class="fchip" data-f="trail-grip">trail-grip</button><button class="fchip" data-f="trust-credibility">trust-credibility</button><button class="fchip" data-f="value-cost">value-cost</button><button class="fchip" data-f="versatility">versatility</button></div><div class="flab">COMPETITIVE FRAMING</div><div class="fgrp"><button class="fchip" data-f="category-education">category-education</button><button class="fchip" data-f="category-shortlist">category-shortlist</button><button class="fchip" data-f="competitor-led">competitor-led</button><button class="fchip" data-f="nto-only">nto-only</button><button class="fchip" data-f="risk-adversarial">risk-adversarial</button></div><div class="flab">EVIDENCE EXPECTATION</div><div class="fgrp"><button class="fchip" data-f="clinical-guidance">clinical-guidance</button><button class="fchip" data-f="general-guidance">general-guidance</button><button class="fchip" data-f="independent-testing">independent-testing</button><button class="fchip" data-f="long-term-ownership">long-term-ownership</button><button class="fchip" data-f="product-specification">product-specification</button><button class="fchip" data-f="runner-community">runner-community</button></div>
+    <button class="addf">+ Add filter</button>
+  </div>
+  <button class="fbtn" data-go-step="10"><svg class="i"><use href="#filter"/></svg>Filter</button>
 </section>
 
 <!-- ================= ICONS (inline, works offline) ================= -->
@@ -742,6 +769,17 @@ function reportReady(instant) {
 }
 document.addEventListener('click', e => { if (e.target.closest('[data-create-report]')) playStep(9); });
 
+// ---- filter panel ----
+function filters(open, chips = []) {
+  q('#fpanel').hidden = !open;
+  document.querySelectorAll('.fchip').forEach(c => c.classList.toggle('on', chips.includes(c.dataset.f)));
+}
+document.addEventListener('click', e => {
+  const c = e.target.closest('.fchip'); if (!c) return;
+  c.classList.toggle('on');
+  if (c.dataset.f === 'runner-community' && c.classList.contains('on') && STEP < 11) STEP = 11;
+});
+
 const STEPS = [
   /* 0 */ { screen: 'reports' },
   /* 1 */ { screen: 'strategy', press: '#btn-new-report', set: () => fillFields(0) },
@@ -752,10 +790,12 @@ const STEPS = [
   /* 6 */ { screen: 'overview', set: () => ob().scrollTop = yOf('#tl1'), play: () => scrollToY(ob(), yOf('#tl1')) },
   /* 7 */ { screen: 'overview', set: () => ob().scrollTop = 99999, play: () => scrollToY(ob(), 99999, 1100) },
   /* 8 */ { screen: 'plans', press: '.gcard [data-plan="cat"]', set: () => selectPlan('cat', false), play: async () => { pb().scrollTop = 0; selectPlan('cat', false); } },
-  /* 9 */ { screen: 'report', press: '[data-plan-card="cat"] [data-create-report]', set: () => reportReady(true), play: () => reportReady(false) },
+  /* 9 */ { screen: 'report', press: '[data-plan-card="cat"] [data-create-report]', set: () => { reportReady(true); filters(false); }, play: () => { filters(false); return reportReady(false); } },
+  /* 10 */ { screen: 'report', press: '.fbtn', set: () => filters(true) },
+  /* 11 */ { screen: 'report', press: '.fchip[data-f="runner-community"]', set: () => filters(true, ['runner-community']) },
 ];
 
-function resetAll() { fillFields(0); }
+function resetAll() { fillFields(0); filters(false); }
 
 function setStep(i) {                 // jump straight to step i (← key, restart, deep links)
   RUN++; STEP = i;
