@@ -8,7 +8,7 @@ A click-through demo of Palmata, rebuilt as real HTML/CSS. Text stays text and t
 ## Presenting
 Use → to advance and ← to step back. You can mix clicks and arrow keys. → on the last step starts over.
 
-On the New Strategy form, click a field and press any key: the preset value types itself.
+On the New Strategy form, click a field and press any key: the preset value types itself. Press a key again while it is typing to fill it instantly.
 
 | # | Step | Reference |
 |---|------|-----------|

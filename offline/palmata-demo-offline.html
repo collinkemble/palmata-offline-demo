@@ -453,25 +453,27 @@ const FIELD_ORDER = ['brand', 'domain', 'guidance'];
 const fld = k => q(`[data-type="${k}"]`);
 function updateCreate() { q('#btn-create').classList.toggle('ready', !!(fld('brand').value && fld('domain').value)); }
 function fillFields(n) { FIELD_ORDER.forEach((k, i) => fld(k).value = i < n ? TYPE[k] : ''); updateCreate(); }
-const typing = {};
+const typing = {}, skip = {};
 async function typeInto(k, alive = () => true) {
   if (typing[k] || fld(k).value === TYPE[k]) return;
-  typing[k] = true;
+  typing[k] = true; skip[k] = false;
   const el = fld(k), text = TYPE[k], fast = text.length > 60;
   el.focus(); el.value = '';
   for (const c of text) {
-    if (!alive()) break;
+    if (!alive() || skip[k]) break;
     el.value += c; el.scrollTop = el.scrollHeight; updateCreate();
     await wait((fast ? 18 : 42) + Math.random() * (fast ? 22 : 45) + (c === ' ' ? 30 : 0));
   }
-  if (alive()) el.value = text;
+  if (alive() || skip[k]) el.value = text;
   typing[k] = false; updateCreate();
   const step = 2 + FIELD_ORDER.indexOf(k); if (step > STEP) STEP = step;
 }
 document.addEventListener('keydown', e => {
   const k = e.target.dataset && e.target.dataset.type;
   if (!k || e.key.startsWith('Arrow') || e.key === 'Tab' || e.metaKey || e.ctrlKey) return;
-  e.preventDefault(); typeInto(k);
+  e.preventDefault();
+  if (typing[k]) skip[k] = true;      // second key press: finish instantly
+  else typeInto(k);
 });
 document.addEventListener('beforeinput', e => { if (e.target.dataset && e.target.dataset.type) e.preventDefault(); });
 
