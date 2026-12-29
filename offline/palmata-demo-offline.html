@@ -1522,6 +1522,7 @@ function setStep(i) {                 // jump straight to step i (← key, resta
   syncUrl();
 }
 async function playStep(i) {          // move forward to step i with its click + animation
+  FIELD_ORDER.forEach(k => { if (typing[k]) skip[k] = true; });   // moving on mid-typing: finish that field instantly
   const my = ++RUN, alive = () => my === RUN;
   const s = STEPS[i];
   if (s.press) { const el = q(s.press); if (el) { await revealForClick(el); if (!alive()) return; el.classList.add('kb-press'); await wait(260); el.classList.remove('kb-press'); } }
