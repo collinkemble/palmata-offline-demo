@@ -23,7 +23,7 @@ On the New Strategy form, click a field and press any key: the preset value type
 | 9 | Report plans, top plan selected (clicking any plan on the Overview opens this page scrolled to that plan) | `reference/04-report-plans-1.png`, `reference/04-report-plans-2.png` |
 | 10 | Brand Perception report (from Create report): 3-second loader, then the report | `reference/05-brand-perception.png` |
 | 11 | Filter panel opens | `reference/06-filters.png` |
-| 12 | runner-community filter selected | `reference/06-filters.png` |
+| 12 | runner-community selected: report refreshes to the filtered view (pill, Clear, Filter 1) | `reference/07-filtered-runner-community.png` |
 
 ## URLs
 Each screen has its own address, so browser Back/Forward work and you can link straight to a screen:
