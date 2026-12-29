@@ -442,6 +442,44 @@
   .src p{font-size:14px;line-height:1.55;color:var(--ink2);margin:0}
   .iconbtn{width:34px;height:34px;border:1px solid var(--line2);border-radius:7px;display:grid;place-items:center;color:var(--ink2);background:#fff}
   .iconbtn .i{width:15px;height:15px}
+
+  /* ---------- SCREEN 9: actions ---------- */
+  .acbody{flex:1;overflow:auto;position:relative;padding:24px 59px 60px 51px}
+  .ac-info{display:flex;align-items:center;gap:10px;height:42px;padding:0 16px;border:1px solid #b9d9f6;background:#eaf5fd;border-radius:7px;font-size:13px;color:var(--ink2)}
+  .ac-info .i{width:16px;height:16px;color:var(--blue)}
+  .ac-ov{display:flex;align-items:center;gap:14px;margin:14px 0 18px;font-size:15px;white-space:nowrap;flex-wrap:wrap}
+  .ac-ov > span{display:inline-flex;align-items:center;gap:6px}
+  .imp,.pv,.stchip,.qw{white-space:nowrap}
+  .ac-ov .div{width:1px;height:24px;background:var(--line2)}
+  .ac-ov .i{width:16px;height:16px}
+  .plab{font-size:10.5px;letter-spacing:.03em;color:var(--ink2)}
+  .pv{display:inline-grid;place-items:center;height:26px;min-width:40px;padding:0 8px;border-radius:4px;font-size:13.5px;font-weight:500}
+  .pv.g{background:#d9f3e3;color:#15803d}.pv.r{background:#fde2e2;color:#d92a4a}.pv.z{background:#eef1f5;color:var(--ink2)}
+  .imp{display:inline-flex;align-items:center;height:30px;padding:0 10px;border:1.5px solid #15803d;border-radius:4px;color:#15803d;font-size:13.5px}
+  .spark{width:110px;height:24px}
+  .ac-tabs{display:flex;gap:6px;border-bottom:2px solid #c3d2de;margin-bottom:24px}
+  .ac-tabs button{height:40px;padding:0 20px;font-size:15px;color:var(--ink2);border-bottom:2px solid transparent;margin-bottom:-2px}
+  .ac-tabs button.on{color:var(--blue-d);border-bottom-color:var(--blue-d)}
+  .ac-tools{display:flex;gap:12px;margin-bottom:22px}
+  .ac-tools .search{flex:1;width:auto}
+  .ac-tools .sel{height:36px;min-width:236px;justify-content:space-between}
+  .ac-tools .sel span{color:var(--ink2)}
+  .ac-grp{font-size:13px;margin:0 0 16px;display:flex;align-items:center;gap:5px}
+  .ac-grp .i{width:13px;height:13px}
+  .ac-grp span{color:var(--ink2)}
+  .ac-grp.b{color:var(--blue)}.ac-grp.a{color:#b77b00}.ac-grp.gr{color:#15803d}
+  .acard{background:#f7f9fa;border:1.5px solid #dce5ec;border-radius:10px;padding:14px 16px 14px 16px;margin-bottom:16px;transition:border-color .15s}
+  .acard:hover{border-color:#b6c1ca}
+  .acard .top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .acard h5{font-size:15px;font-weight:400;margin:6px 0 0}
+  .acard .bot{display:flex;align-items:center;gap:8px;margin-top:10px}
+  .acard .bot .sp{flex:1}
+  .stchip{display:inline-flex;align-items:center;gap:7px;height:32px;padding:0 10px;border:1px solid var(--line2);border-radius:5px;background:#fff;font-size:14px}
+  .stchip .i{width:14px;height:14px}
+  .stchip .chev{width:12px;height:12px;color:var(--ink2)}
+  .qw{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 10px;border:1px solid var(--line2);border-radius:5px;background:#fff;font-size:14px}
+  .qw .i{width:14px;height:14px;color:var(--blue)}
+  .acard[hidden],.ac-grp[hidden]{display:none}
   /* ---------- screens + motion ---------- */
   .screen[hidden]{display:none!important}
   @keyframes scrIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
@@ -481,7 +519,7 @@
   <button class="sitem"><svg class="i"><use href="#clip"/></svg>Strategic Analysis</button>
   <button class="sitem" data-nav="topics" data-go-step="12"><svg class="i"><use href="#msgs"/></svg>Topics &amp; Prompts</button>
   <button class="sitem"><svg class="i"><use href="#globe"/></svg>Sources <span class="cnt">1168</span></button>
-  <button class="sitem"><svg class="i"><use href="#steps"/></svg>Actions <span class="cnt">15</span></button>
+  <button class="sitem" data-nav="actions" data-go-step="17"><svg class="i"><use href="#steps"/></svg>Actions <span class="cnt">15</span></button>
   </div>
   <div class="nav-strat" hidden>
   <div class="slabel">STRATEGY</div>
@@ -944,6 +982,63 @@
   <div class="factions"><button class="fbtn"><svg class="i"><use href="#filter"/></svg>Filter</button></div>
 </section>
 
+<!-- ================= SCREEN 9: ACTIONS ================= -->
+<section class="main screen" data-screen="actions" hidden>
+  <div class="mhead">
+    <button class="tog" aria-label="Toggle sidebar"><svg class="i"><use href="#panel"/></svg></button>
+    <div class="crumb"><a data-go-step="0">Reports</a><span class="sep">/</span><a>Northern Trail Outfitters</a><span class="sep">/</span><b>Actions</b></div>
+    <span class="pill sched" style="height:26px;border-radius:13px"><svg class="i"><use href="#clock"/></svg>Not scheduled</span>
+    <span class="pill-o"><svg class="i"><use href="#info"/></svg>Report Plan</span>
+    <button class="sel"><span class="today"></span><svg class="i"><use href="#chev"/></svg></button>
+    <button class="btn-blue"><svg class="i"><use href="#plus"/></svg>New Report</button>
+  </div>
+  <div class="acbody" id="acbody">
+    <div class="ac-info"><svg class="i"><use href="#info"/></svg>Prioritized actions to improve how AI perceives your brand, grounded in audit evidence. Sorted by simulated impact or effort.</div>
+    <div class="sl" style="margin-top:22px">Overview</div>
+    <div class="ac-ov"><span>77 prompts run</span><span class="div"></span><span><svg class="i" style="color:#15803d"><use href="#trend"/></svg> 15 improved</span><span class="div"></span><span><svg class="i" style="color:#15803d"><use href="#checkc"/></svg> 15/15 validated</span><span class="div"></span>
+      <span class="plab">PERCEPTION</span><span class="pv g">+3%</span><svg class="spark" viewBox="0 0 110 24"><path d="M4 20 C 40 20, 70 9.4, 106 7.4 L106 24 L4 24 Z" fill="#dff3e7"/><path d="M4 20 C 40 20, 70 9.4, 106 7.4" fill="none" stroke="#15803d" stroke-width="1.6"/><circle cx="4" cy="20" r="2" fill="#15803d"/><circle cx="106" cy="7.4" r="2.4" fill="#15803d"/></svg><span class="pv g">+24%</span><span class="imp">Improvement: +21%</span></div>
+    <div class="ac-tabs"><button class="on" data-actab="all">All</button><button data-actab="qw">Quick Wins (7)</button><button data-actab="other">Other (8)</button></div>
+    <div class="ac-tools"><div class="search"><svg class="i"><use href="#search"/></svg><input placeholder="Filter..."></div>
+      <button class="sel"><span>Sort by:</span> Simulated Impact<svg class="i"><use href="#chev"/></svg></button>
+      <button class="sel" style="min-width:0"><svg class="i"><use href="#download"/></svg>Download CSV</button></div>
+    <div class="ac-grp b" data-grp>Update Existing Content <span>(7)</span><svg class="i"><use href="#info"/></svg></div>
+    <div class="acard" data-qw="1"><div class="top"><h5>Capture “easy race-day” queries where users want comfort over aggressive performance</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+      <div class="bot"><span class="stchip"><svg class="i"><use href="#spinp"/></svg>Under Review<svg class="i chev"><use href="#chev"/></svg></span><span class="qw"><svg class="i"><use href="#zap"/></svg>Quick Win</span><span class="sp"></span><span class="plab">PERCEPTION</span><span class="pv z">0%</span><svg class="spark" viewBox="0 0 110 24"><path d="M4 20 C 40 20, 70 4.600000000000001, 106 2.6000000000000014 L106 24 L4 24 Z" fill="#dff3e7"/><path d="M4 20 C 40 20, 70 4.600000000000001, 106 2.6000000000000014" fill="none" stroke="#15803d" stroke-width="1.6"/><circle cx="4" cy="20" r="2" fill="#15803d"/><circle cx="106" cy="2.6000000000000014" r="2.4" fill="#15803d"/></svg><span class="pv g">+29%</span><span class="imp">Improvement: +29%</span></div></div>
+    <div class="acard" data-qw="0"><div class="top"><h5>Make NTO a credible option for long runs and marathon training contexts</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+      <div class="bot"><span class="stchip"><svg class="i"><use href="#circle"/></svg>To Do<svg class="i chev"><use href="#chev"/></svg></span><span class="sp"></span><span class="plab">PERCEPTION</span><span class="pv g">+7%</span><svg class="spark" viewBox="0 0 110 24"><path d="M4 20 C 40 20, 70 5.800000000000001, 106 3.8000000000000007 L106 24 L4 24 Z" fill="#dff3e7"/><path d="M4 20 C 40 20, 70 5.800000000000001, 106 3.8000000000000007" fill="none" stroke="#15803d" stroke-width="1.6"/><circle cx="4" cy="20" r="2" fill="#15803d"/><circle cx="106" cy="3.8000000000000007" r="2.4" fill="#15803d"/></svg><span class="pv g">+34%</span><span class="imp">Improvement: +27%</span></div></div>
+    <div class="acard" data-qw="0"><div class="top"><h5>Align with how AI systems evaluate shoes using load, adaptation, and individual response</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+      <div class="bot"><span class="stchip"><svg class="i"><use href="#circle"/></svg>To Do<svg class="i chev"><use href="#chev"/></svg></span><span class="sp"></span><span class="plab">PERCEPTION</span><span class="pv g">+14%</span><svg class="spark" viewBox="0 0 110 24"><path d="M4 20 C 40 20, 70 7.600000000000001, 106 5.600000000000001 L106 24 L4 24 Z" fill="#dff3e7"/><path d="M4 20 C 40 20, 70 7.600000000000001, 106 5.600000000000001" fill="none" stroke="#15803d" stroke-width="1.6"/><circle cx="4" cy="20" r="2" fill="#15803d"/><circle cx="106" cy="5.600000000000001" r="2.4" fill="#15803d"/></svg><span class="pv g">+38%</span><span class="imp">Improvement: +24%</span></div></div>
+    <div class="acard" data-qw="0"><div class="top"><h5>Own the “one shoe for everything” durability narrative instead of losing to specialists</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+      <div class="bot"><span class="stchip"><svg class="i"><use href="#circle"/></svg>To Do<svg class="i chev"><use href="#chev"/></svg></span><span class="sp"></span><span class="plab">PERCEPTION</span><span class="pv g">+27%</span><svg class="spark" viewBox="0 0 110 24"><path d="M4 20 C 40 20, 70 10.6, 106 8.6 L106 24 L4 24 Z" fill="#dff3e7"/><path d="M4 20 C 40 20, 70 10.6, 106 8.6" fill="none" stroke="#15803d" stroke-width="1.6"/><circle cx="4" cy="20" r="2" fill="#15803d"/><circle cx="106" cy="8.6" r="2.4" fill="#15803d"/></svg><span class="pv g">+46%</span><span class="imp">Improvement: +19%</span></div></div>
+    <div class="acard" data-qw="0"><div class="top"><h5>Increase credibility by giving AI concrete data points to cite for performance and training use</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+      <div class="bot"><span class="stchip"><svg class="i"><use href="#circle"/></svg>To Do<svg class="i chev"><use href="#chev"/></svg></span><span class="sp"></span><span class="plab">PERCEPTION</span><span class="pv g">+25%</span><svg class="spark" viewBox="0 0 110 24"><path d="M4 20 C 40 20, 70 11.8, 106 9.8 L106 24 L4 24 Z" fill="#dff3e7"/><path d="M4 20 C 40 20, 70 11.8, 106 9.8" fill="none" stroke="#15803d" stroke-width="1.6"/><circle cx="4" cy="20" r="2" fill="#15803d"/><circle cx="106" cy="9.8" r="2.4" fill="#15803d"/></svg><span class="pv g">+42%</span><span class="imp">Improvement: +17%</span></div></div>
+    <div class="acard" data-qw="0" id="ac-win"><div class="top"><h5>Win durability comparison queries by directly answering how NTO holds up vs known long-lasting competitors</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+      <div class="bot"><span class="stchip"><svg class="i"><use href="#circle"/></svg>To Do<svg class="i chev"><use href="#chev"/></svg></span><span class="sp"></span><span class="plab">PERCEPTION</span><span class="pv r">-20%</span><svg class="spark" viewBox="0 0 110 24"><path d="M4 20 C 40 20, 70 11.8, 106 9.8 L106 24 L4 24 Z" fill="#fbe3e5"/><path d="M4 20 C 40 20, 70 11.8, 106 9.8" fill="none" stroke="#d92a4a" stroke-width="1.6"/><circle cx="4" cy="20" r="2" fill="#d92a4a"/><circle cx="106" cy="9.8" r="2.4" fill="#d92a4a"/></svg><span class="pv r">-3%</span><span class="imp">Improvement: +17%</span></div></div>
+    <div class="acard" data-qw="1"><div class="top"><h5>Own the short-run durability narrative instead of losing all durability conversations</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+      <div class="bot"><span class="stchip"><svg class="i"><use href="#circle"/></svg>To Do<svg class="i chev"><use href="#chev"/></svg></span><span class="qw"><svg class="i"><use href="#zap"/></svg>Quick Win</span><span class="sp"></span><span class="plab">PERCEPTION</span><span class="pv g">+3%</span><svg class="spark" viewBox="0 0 110 24"><path d="M4 20 C 40 20, 70 14.2, 106 12.2 L106 24 L4 24 Z" fill="#dff3e7"/><path d="M4 20 C 40 20, 70 14.2, 106 12.2" fill="none" stroke="#15803d" stroke-width="1.6"/><circle cx="4" cy="20" r="2" fill="#15803d"/><circle cx="106" cy="12.2" r="2.4" fill="#15803d"/></svg><span class="pv g">+16%</span><span class="imp">Improvement: +13%</span></div></div>
+    <div class="ac-grp a" id="ac-counter" data-grp>Counter Narratives <span>(6)</span><svg class="i"><use href="#info"/></svg></div>
+    <div class="acard" data-qw="1"><div class="top"><h5>Stop AI from categorizing NTO as inherently non-performance due to comfort-first design.</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+      <div class="bot"><span class="stchip"><svg class="i"><use href="#circle"/></svg>To Do<svg class="i chev"><use href="#chev"/></svg></span><span class="qw"><svg class="i"><use href="#zap"/></svg>Quick Win</span><span class="sp"></span><span class="plab">PERCEPTION</span><span class="pv z">0%</span><svg class="spark" viewBox="0 0 110 24"><path d="M4 20 C 40 20, 70 4.600000000000001, 106 2.6000000000000014 L106 24 L4 24 Z" fill="#dff3e7"/><path d="M4 20 C 40 20, 70 4.600000000000001, 106 2.6000000000000014" fill="none" stroke="#15803d" stroke-width="1.6"/><circle cx="4" cy="20" r="2" fill="#15803d"/><circle cx="106" cy="2.6000000000000014" r="2.4" fill="#15803d"/></svg><span class="pv g">+29%</span><span class="imp">Improvement: +29%</span></div></div>
+    <div class="acard" data-qw="1"><div class="top"><h5>Ensure AI systems interpret cushioning changes as intentional behavior rather than durability breakdown.</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+      <div class="bot"><span class="stchip"><svg class="i"><use href="#circle"/></svg>To Do<svg class="i chev"><use href="#chev"/></svg></span><span class="qw"><svg class="i"><use href="#zap"/></svg>Quick Win</span><span class="sp"></span><span class="plab">PERCEPTION</span><span class="pv g">+25%</span><svg class="spark" viewBox="0 0 110 24"><path d="M4 20 C 40 20, 70 10.6, 106 8.6 L106 24 L4 24 Z" fill="#dff3e7"/><path d="M4 20 C 40 20, 70 10.6, 106 8.6" fill="none" stroke="#15803d" stroke-width="1.6"/><circle cx="4" cy="20" r="2" fill="#15803d"/><circle cx="106" cy="8.6" r="2.4" fill="#15803d"/></svg><span class="pv g">+44%</span><span class="imp">Improvement: +19%</span></div></div>
+    <div class="acard" data-qw="0"><div class="top"><h5>Establish a clear and repeatable positioning for NTO in mixed-use scenarios.</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+      <div class="bot"><span class="stchip"><svg class="i"><use href="#circle"/></svg>To Do<svg class="i chev"><use href="#chev"/></svg></span><span class="sp"></span><span class="plab">PERCEPTION</span><span class="pv g">+8%</span><svg class="spark" viewBox="0 0 110 24"><path d="M4 20 C 40 20, 70 11.200000000000001, 106 9.200000000000001 L106 24 L4 24 Z" fill="#dff3e7"/><path d="M4 20 C 40 20, 70 11.200000000000001, 106 9.200000000000001" fill="none" stroke="#15803d" stroke-width="1.6"/><circle cx="4" cy="20" r="2" fill="#15803d"/><circle cx="106" cy="9.200000000000001" r="2.4" fill="#15803d"/></svg><span class="pv g">+26%</span><span class="imp">Improvement: +18%</span></div></div>
+    <div class="acard" data-qw="0"><div class="top"><h5>Ensure NTO remains eligible in long-distance and marathon training recommendations.</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+      <div class="bot"><span class="stchip"><svg class="i"><use href="#circle"/></svg>To Do<svg class="i chev"><use href="#chev"/></svg></span><span class="sp"></span><span class="plab">PERCEPTION</span><span class="pv g">+25%</span><svg class="spark" viewBox="0 0 110 24"><path d="M4 20 C 40 20, 70 11.8, 106 9.8 L106 24 L4 24 Z" fill="#dff3e7"/><path d="M4 20 C 40 20, 70 11.8, 106 9.8" fill="none" stroke="#15803d" stroke-width="1.6"/><circle cx="4" cy="20" r="2" fill="#15803d"/><circle cx="106" cy="9.8" r="2.4" fill="#15803d"/></svg><span class="pv g">+42%</span><span class="imp">Improvement: +17%</span></div></div>
+    <div class="acard" data-qw="1"><div class="top"><h5>Expand perceived use cases so NTO isn’t excluded from longer-run discussions.</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+      <div class="bot"><span class="stchip"><svg class="i"><use href="#spino"/></svg>In Progress<svg class="i chev"><use href="#chev"/></svg></span><span class="qw"><svg class="i"><use href="#zap"/></svg>Quick Win</span><span class="sp"></span><span class="plab">PERCEPTION</span><span class="pv r">-57%</span><svg class="spark" viewBox="0 0 110 24"><path d="M4 20 C 40 20, 70 15.4, 106 13.4 L106 24 L4 24 Z" fill="#fbe3e5"/><path d="M4 20 C 40 20, 70 15.4, 106 13.4" fill="none" stroke="#d92a4a" stroke-width="1.6"/><circle cx="4" cy="20" r="2" fill="#d92a4a"/><circle cx="106" cy="13.4" r="2.4" fill="#d92a4a"/></svg><span class="pv r">-46%</span><span class="imp">Improvement: +11%</span></div></div>
+    <div class="acard" data-qw="1"><div class="top"><h5>Correct the assumption that visible outsole smoothing necessarily means the shoe has lost grip or useful life.</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+      <div class="bot"><span class="stchip"><svg class="i"><use href="#circle"/></svg>To Do<svg class="i chev"><use href="#chev"/></svg></span><span class="qw"><svg class="i"><use href="#zap"/></svg>Quick Win</span><span class="sp"></span><span class="plab">PERCEPTION</span><span class="pv r">-7%</span><svg class="spark" viewBox="0 0 110 24"><path d="M4 20 C 40 20, 70 20, 106 18 L106 24 L4 24 Z" fill="#fbe3e5"/><path d="M4 20 C 40 20, 70 20, 106 18" fill="none" stroke="#d92a4a" stroke-width="1.6"/><circle cx="4" cy="20" r="2" fill="#d92a4a"/><circle cx="106" cy="18" r="2.4" fill="#d92a4a"/></svg><span class="pv r">-6%</span><span class="imp">Improvement: +1%</span></div></div>
+    <div class="ac-grp gr" data-grp>Leverage Recency <span>(2)</span><svg class="i"><use href="#info"/></svg></div>
+    <div class="acard" data-qw="0"><div class="top"><h5>Earn visibility in high-mileage and marathon training queries where NTO is currently absent</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+      <div class="bot"><span class="stchip"><svg class="i"><use href="#circle"/></svg>To Do<svg class="i chev"><use href="#chev"/></svg></span><span class="sp"></span><span class="plab">PERCEPTION</span><span class="pv z">0%</span><svg class="spark" viewBox="0 0 110 24"><path d="M4 20 C 40 20, 70 7.0, 106 5.0 L106 24 L4 24 Z" fill="#dff3e7"/><path d="M4 20 C 40 20, 70 7.0, 106 5.0" fill="none" stroke="#15803d" stroke-width="1.6"/><circle cx="4" cy="20" r="2" fill="#15803d"/><circle cx="106" cy="5.0" r="2.4" fill="#15803d"/></svg><span class="pv g">+25%</span><span class="imp">Improvement: +25%</span></div></div>
+    <div class="acard" data-qw="1"><div class="top"><h5>Reclaim visibility in mixed-terrain and versatility queries with fresher positioning</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
+      <div class="bot"><span class="stchip"><svg class="i"><use href="#circle"/></svg>To Do<svg class="i chev"><use href="#chev"/></svg></span><span class="qw"><svg class="i"><use href="#zap"/></svg>Quick Win</span><span class="sp"></span><span class="plab">PERCEPTION</span><span class="pv z">0%</span><svg class="spark" viewBox="0 0 110 24"><path d="M4 20 C 40 20, 70 9.4, 106 7.4 L106 24 L4 24 Z" fill="#dff3e7"/><path d="M4 20 C 40 20, 70 9.4, 106 7.4" fill="none" stroke="#15803d" stroke-width="1.6"/><circle cx="4" cy="20" r="2" fill="#15803d"/><circle cx="106" cy="7.4" r="2.4" fill="#15803d"/></svg><span class="pv g">+21%</span><span class="imp">Improvement: +21%</span></div></div>
+  </div>
+  <div class="tnote">Investigation and content by AI agents - verify before taking action</div>
+  <div class="factions"><button class="fbtn"><svg class="i"><use href="#filter"/></svg>Filter</button></div>
+</section>
+
 <!-- ================= ICONS (inline, works offline) ================= -->
 <svg width="0" height="0" style="position:absolute">
   <symbol id="zap" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7Z"/></symbol>
@@ -983,6 +1078,10 @@
   <symbol id="nocite" viewBox="0 0 24 24"><path d="M5 17c2-1 3-3 3-6H5V6h5v5c0 4-2 6-5 7ZM14 17c2-1 3-3 3-6h-3V6h5v5c0 4-2 6-5 7Z"/><path d="M3 3l18 18"/></symbol>
   <symbol id="link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
   <symbol id="chevup" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
+  <symbol id="circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/></symbol>
+  <symbol id="spinp" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 1 1-8 5.6" stroke="#7a3ff2" stroke-width="2.2"/></symbol>
+  <symbol id="spino" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 0 1 0 17" stroke="#ea8a0b" stroke-width="2.2"/><path d="M12 20.5a8.5 8.5 0 0 1 0-17" stroke="#dce5ec" stroke-width="2"/></symbol>
+  <symbol id="trend" viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8M15 7h6v6"/></symbol>
   <symbol id="kebab" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="12" cy="19" r="1.2" fill="currentColor"/></symbol>
 </svg>
 
@@ -1003,9 +1102,9 @@ function show(screen) {
     if (el) { el.classList.remove('enter'); void el.offsetWidth; el.classList.add('enter'); }
     lastScreen = screen;
   }
-  const titles = { reports: 'Reports', strategy: 'New Strategy', overview: 'Northern Trail Outfitters', plans: 'Report plans', report: 'Brand Perception', topics: 'Topics & Prompts', topic: 'Race-Day Footwear', prompt: 'top lightweight race-day shoes' };
-  const nav = { reports: 'all-reports', strategy: 'new-strategy', overview: 'overview', plans: 'report-plans', report: 'brand-perception', topics: 'topics', topic: 'topics', prompt: 'topics' }[screen];
-  const group = { overview: 'strat', plans: 'strat', report: 'report', topics: 'report', topic: 'report', prompt: 'report' }[screen] || 'main';
+  const titles = { reports: 'Reports', strategy: 'New Strategy', overview: 'Northern Trail Outfitters', plans: 'Report plans', report: 'Brand Perception', topics: 'Topics & Prompts', topic: 'Race-Day Footwear', prompt: 'top lightweight race-day shoes', actions: 'Actions' };
+  const nav = { reports: 'all-reports', strategy: 'new-strategy', overview: 'overview', plans: 'report-plans', report: 'brand-perception', topics: 'topics', topic: 'topics', prompt: 'topics', actions: 'actions' }[screen];
+  const group = { overview: 'strat', plans: 'strat', report: 'report', topics: 'report', topic: 'report', prompt: 'report', actions: 'report' }[screen] || 'main';
   ['main', 'strat', 'report'].forEach(g => { const el = q('.nav-' + g), on = g === group; if (el.hidden === on) el.hidden = !on; });
   document.querySelectorAll('[data-nav]').forEach(b => b.classList.toggle('active', b.dataset.nav === nav));
   document.title = (titles[screen] || 'Palmata') + ' – Palmata';
@@ -1184,6 +1283,14 @@ document.addEventListener('click', e => {
   c.classList.toggle('on');
 });
 
+// ---- actions tabs (All / Quick Wins / Other) ----
+function acTab(t) {
+  document.querySelectorAll('[data-actab]').forEach(b => b.classList.toggle('on', b.dataset.actab === t));
+  document.querySelectorAll('#acbody .acard').forEach(c => c.hidden = t === 'qw' ? c.dataset.qw !== '1' : t === 'other' ? c.dataset.qw === '1' : false);
+  document.querySelectorAll('#acbody [data-grp]').forEach(g => { let n = g.nextElementSibling, any = false; while (n && n.classList.contains('acard')) { if (!n.hidden) any = true; n = n.nextElementSibling; } g.hidden = !any; });
+}
+document.addEventListener('click', e => { const b = e.target.closest('[data-actab]'); if (b) acTab(b.dataset.actab); });
+
 const STEPS = [
   /* 0 */ { screen: 'reports' },
   /* 1 */ { screen: 'strategy', press: '#btn-new-report', set: () => fillFields(0) },
@@ -1202,6 +1309,9 @@ const STEPS = [
   /* 14 */ { screen: 'topic', set: () => q('#tdbody').scrollTop = yIn('#tdbody', '#tdprompts'), play: () => scrollToY(q('#tdbody'), yIn('#tdbody', '#tdprompts'), 900) },
   /* 15 */ { screen: 'prompt', press: '[data-screen="topic"] .pcard[data-go-step="15"]', set: () => { q('#pdbody').scrollTop = 0; } },
   /* 16 */ { screen: 'prompt', set: () => q('#pdbody').scrollTop = yIn('#pdbody', '#pd-velora') - 70, play: () => scrollToY(q('#pdbody'), yIn('#pdbody', '#pd-velora') - 70, 1100) },
+  /* 17 */ { screen: 'actions', press: '.nav-report [data-nav="actions"]', set: () => { acTab('all'); q('#acbody').scrollTop = 0; } },
+  /* 18 */ { screen: 'actions', set: () => q('#acbody').scrollTop = yIn('#acbody', '#ac-win') - 8, play: () => scrollToY(q('#acbody'), yIn('#acbody', '#ac-win') - 8, 1000) },
+  /* 19 */ { screen: 'actions', set: () => q('#acbody').scrollTop = 99999, play: () => scrollToY(q('#acbody'), 99999, 1000) },
 ];
 
 function resetAll() { fillFields(0); filters(false); setView('all', false); }
@@ -1245,7 +1355,7 @@ addEventListener('keydown', e => {
 
 // ---------- semantic URLs + browser Back/Forward ----------
 // One history entry per screen (typing/scrolling inside a screen doesn't add entries).
-const URLS = { reports: '', strategy: 'new-strategy', overview: 'strategy-overview', plans: 'report-plans', report: 'brand-perception', topics: 'topics-prompts', topic: 'topics-prompts/race-day-footwear', prompt: 'topics-prompts/race-day-footwear/top-lightweight-race-day-shoes' };
+const URLS = { reports: '', strategy: 'new-strategy', overview: 'strategy-overview', plans: 'report-plans', report: 'brand-perception', topics: 'topics-prompts', topic: 'topics-prompts/race-day-footwear', prompt: 'topics-prompts/race-day-footwear/top-lightweight-race-day-shoes', actions: 'actions' };
 const PLAN_SLUG = { cat: 'running-category-consideration', model: 'running-model-choice', evidence: 'running-evidence-and-attribution', purchase: 'running-purchase-confidence' };
 let fromHistory = false;
 function urlFor() {
@@ -1264,7 +1374,7 @@ function applyUrl() {                     // URL -> screen (initial load, Back, 
   if (scr === 'topics-prompts' && sub2) { fromHistory = true; setStep(15); fromHistory = false; return; }
   const filled = FIELD_ORDER.filter(k => fld(k).value).length;
   if (scr === 'topics-prompts' && sub === 'race-day-footwear') { fromHistory = true; setStep(13); fromHistory = false; return; }
-  const map = { '': 0, 'reports': 0, 'new-strategy': 1 + filled, 'strategy-overview': 5, 'report-plans': 8, 'brand-perception': 9, 'topics-prompts': 12 };
+  const map = { '': 0, 'reports': 0, 'new-strategy': 1 + filled, 'strategy-overview': 5, 'report-plans': 8, 'brand-perception': 9, 'topics-prompts': 12, 'actions': 17 };
   let step = map[scr] !== undefined ? map[scr] : 0;
   if (step === 1 + filled && step > 4) step = 4;
   fromHistory = true;
