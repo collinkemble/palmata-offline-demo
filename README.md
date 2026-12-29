@@ -17,27 +17,18 @@ On the New Strategy form, click a field and press any key: the preset value type
 | 3 | Brand typed | |
 | 4 | Domain typed | |
 | 5 | Strategy guidance typed | |
-| 6 | Strategy overview (from Create strategy) | `reference/03-overview-1.png` |
-| 7 | Scrolls to Rollout plan | `reference/03-overview-2.png` |
-| 8 | Scrolls to report plans + Expand the program | `reference/03-overview-3.png` |
-| 9 | Report plans, top plan selected (clicking any plan on the Overview opens this page scrolled to that plan) | `reference/04-report-plans-1.png`, `reference/04-report-plans-2.png` |
-| 10 | Brand Perception report (from Create report): 3-second loader, then the report | `reference/05-brand-perception.png` |
-| 11 | Filter panel opens | `reference/06-filters.png` |
-| 12 | runner-community selected: report refreshes to the filtered view (pill, Clear, Filter 1) | `reference/07-filtered-runner-community.png` |
-| 13 | Topics & Prompts (from the left menu) | `reference/08-topics-prompts.png` |
-| 14 | Race-Day Footwear topic (click the top topic) | `reference/09-topic-race-day-1.png` |
-| 15 | Scrolls to the topic's prompts | `reference/09-topic-race-day-2.png` |
-| 16 | Prompt detail: top lightweight race-day shoes (click the 2nd prompt) | `reference/10-prompt-detail-1.png` |
-| 17 | Scrolls to Where Velora fits / sources | `reference/10-prompt-detail-2.png` |
-| 18 | Actions (from the left menu) | `reference/11-actions-1.png` |
-| 19 | Scrolls to Counter Narratives | `reference/11-actions-2.png` |
-| 20 | Scrolls to Leverage Recency (end) | `reference/11-actions-3.png` |
-| 21 | Action detail: Make NTO a credible option for long runs (click the 2nd action) | `reference/12-action-detail-1.png` |
-| 22 | Overview and Simulations columns scroll independently | `reference/12-action-detail-2.png` |
-| 23 | Simulation page scrolls to “In practical terms…” | `reference/12-action-detail-3.png` |
-| 24 | Simulation page scrolls to Durability FAQ | — |
-| 25 | Simulation page scrolls to Long-run use FAQ | — |
-| 26 | Simulation page scrolls to 2026 Long-Distance Training FAQ | — |
+| 6 | Strategy overview (from Create strategy) | `reference/03-overview-1.png` – `03-overview-3.png` |
+| 7 | Report plans, top plan selected (clicking any plan on the Overview opens this page scrolled to that plan) | `reference/04-report-plans-1.png`, `reference/04-report-plans-2.png` |
+| 8 | Brand Perception report (from Create report): 3-second loader, then the report | `reference/05-brand-perception.png` |
+| 9 | Filter panel opens | `reference/06-filters.png` |
+| 10 | runner-community selected: report refreshes to the filtered view (pill, Clear, Filter 1) | `reference/07-filtered-runner-community.png` |
+| 11 | Topics & Prompts (from the left menu) | `reference/08-topics-prompts.png` |
+| 12 | Race-Day Footwear topic (click the top topic) | `reference/09-topic-race-day-1.png`, `-2.png` |
+| 13 | Prompt detail: top lightweight race-day shoes (click the 2nd prompt) | `reference/10-prompt-detail-1.png`, `-2.png` |
+| 14 | Actions (from the left menu) | `reference/11-actions-1.png` – `-3.png` |
+| 15 | Action detail: Make NTO a credible option for long runs (click the 2nd action) | `reference/12-action-detail-1.png` – `-3.png` |
+
+→ only scrolls when the next thing to click is out of view (for example, the Overview scrolls down to the report plan before it is clicked); otherwise pages stay where they are and you can scroll them yourself. Click the Palmata logo at any time to return to step 1.
 
 ## URLs
 Each screen has its own address, so browser Back/Forward work and you can link straight to a screen:
