@@ -32,10 +32,16 @@ On the New Strategy form, click a field and press any key: the preset value type
 | 18 | Actions (from the left menu) | `reference/11-actions-1.png` |
 | 19 | Scrolls to Counter Narratives | `reference/11-actions-2.png` |
 | 20 | Scrolls to Leverage Recency (end) | `reference/11-actions-3.png` |
+| 21 | Action detail: Make NTO a credible option for long runs (click the 2nd action) | `reference/12-action-detail-1.png` |
+| 22 | Overview and Simulations columns scroll independently | `reference/12-action-detail-2.png` |
+| 23 | Simulation page scrolls to “In practical terms…” | `reference/12-action-detail-3.png` |
+| 24 | Simulation page scrolls to Durability FAQ | — |
+| 25 | Simulation page scrolls to Long-run use FAQ | — |
+| 26 | Simulation page scrolls to 2026 Long-Distance Training FAQ | — |
 
 ## URLs
 Each screen has its own address, so browser Back/Forward work and you can link straight to a screen:
-`#new-strategy`, `#strategy-overview`, `#report-plans/<plan>` (e.g. `#report-plans/running-model-choice`), `#brand-perception`, `#topics-prompts`, `#topics-prompts/race-day-footwear`, `#topics-prompts/race-day-footwear/top-lightweight-race-day-shoes`, `#actions`.
+`#new-strategy`, `#strategy-overview`, `#report-plans/<plan>` (e.g. `#report-plans/running-model-choice`), `#brand-perception`, `#topics-prompts`, `#topics-prompts/race-day-footwear`, `#topics-prompts/race-day-footwear/top-lightweight-race-day-shoes`, `#actions`, `#actions/make-nto-credible-long-runs`.
 
 ## Hosting (Heroku)
 `server.js`, `package.json` and `Procfile` provide a tiny Node static server with no dependencies.
