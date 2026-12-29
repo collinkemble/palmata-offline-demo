@@ -134,6 +134,70 @@
   .tpl-item .top b{font-weight:600;color:var(--ink)}
   .tpl-item .top span{color:var(--ink2)}
   .tpl-item .bd{font-size:13px;color:#4d6680;line-height:1.5;margin-top:10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+  /* ---------- SCREEN 3: strategy overview ---------- */
+  .nav-main,.nav-strat{animation:fadeUp .3s ease-out}
+  .nav-main[hidden],.nav-strat[hidden]{display:none}
+  .cnt{display:inline-grid;place-items:center;min-width:22px;height:20px;padding:0 6px;border-radius:10px;background:#e7f2fd;color:var(--blue);font-size:12px;font-weight:600;margin-left:4px}
+  .sitem.active .cnt{background:rgba(255,255,255,.25);color:#fff}
+  .sbtn.exp{margin-top:2px}
+  .crumb{display:flex;align-items:center;gap:8px;font-size:14.5px;flex:1}
+  .crumb a{color:var(--ink2);cursor:pointer}
+  .crumb a:hover{color:var(--ink)}
+  .crumb .sep{color:#b6c1ca}
+  .crumb b{font-weight:600}
+  .pill-o{display:flex;align-items:center;gap:5px;height:26px;padding:0 10px;border:1px solid var(--line2);border-radius:13px;font-size:12.5px;color:var(--ink2);background:#fff}
+  .pill-o .i{width:13px;height:13px}
+  .sel{display:flex;align-items:center;gap:10px;height:34px;padding:0 10px 0 12px;border:1px solid var(--line2);border-radius:7px;font-size:14px;background:#fff}
+  .sel .i{width:14px;height:14px}
+  .obody{flex:1;overflow:auto;padding:0 24px 60px;position:relative}
+  .ocol{max-width:912px;margin:0 auto}
+  .otitle{display:flex;align-items:baseline;gap:10px;margin-top:34px}
+  .otitle h2{font-size:33px;font-weight:600;letter-spacing:-.01em;margin:0}
+  .otitle .site-link{font-size:14.5px}
+  .ometa{display:flex;gap:20px;font-size:14px;color:var(--ink2);margin:14px 0 0;padding-bottom:22px;border-bottom:1px solid #dce5ec}
+  .objective{margin-top:32px;background:#eff5fd;border:1px solid #d8e6f8;border-radius:10px;padding:30px 32px 30px}
+  .objective .lbl{font-size:12.5px;font-weight:500;color:var(--blue)}
+  .objective h3{font-size:24px;font-weight:600;line-height:1.32;margin:12px 0 0;padding-bottom:40px;border-bottom:1px solid #d3e0ef}
+  .exec{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;color:var(--ink2);margin-top:26px}
+  .exec .i{width:14px;height:14px}
+  .objective p{font-size:16px;line-height:1.62;color:var(--ink2);margin:12px 0 0}
+  .three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+  .tcard{border:1px solid #dce5ec;border-radius:10px;padding:20px 20px 24px}
+  .ibox{width:32px;height:32px;border:1px solid #dce5ec;border-radius:7px;display:grid;place-items:center;color:var(--blue);margin-bottom:18px}
+  .ibox .i{width:17px;height:17px}
+  .tcard h4{font-size:14.5px;font-weight:600;margin:0 0 10px}
+  .tcard p{font-size:14px;line-height:1.5;margin:0;color:var(--ink)}
+  .h3row{display:flex;align-items:center;gap:10px;margin:52px 0 32px}
+  .h3row h3{font-size:20px;font-weight:600;margin:0}
+  .badge-n{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:11px;background:#e7f2fd;color:var(--blue);font-size:12px;font-weight:600}
+  .tl{position:relative;padding-left:48px}
+  .tl:before{content:"";position:absolute;left:15px;top:24px;bottom:40px;width:2px;background:#dce5ec}
+  .tli{position:relative;margin-bottom:16px}
+  .num{position:absolute;left:-48px;top:16px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:13.5px;font-weight:600;background:#fff;border:1.5px solid var(--blue);color:var(--blue)}
+  .num.on{background:var(--blue);color:#fff}
+  .tlc{border:1px solid #dce5ec;border-radius:10px;padding:22px 24px 20px}
+  .tlc h4{font-size:15.5px;font-weight:600;margin:0 0 10px}
+  .tlc > p{font-size:14px;line-height:1.5;color:var(--ink2);margin:0 0 18px}
+  .ktable{background:#f7f9fc;border:1px solid #dce5ec;border-radius:7px;padding:0 16px}
+  .krow{display:grid;grid-template-columns:144px 1fr;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid #dce5ec}
+  .krow:last-child{border-bottom:0}
+  .krow .k{font-size:12.5px;font-weight:500;color:#6c737e}
+  .krow .v{font-size:14px;line-height:1.5}
+  .chips{display:flex;gap:8px;flex-wrap:wrap}
+  .chip{display:inline-flex;align-items:center;gap:5px;height:26px;padding:0 8px;border:1px solid var(--line2);border-radius:5px;font-size:12.5px;background:#fff;color:var(--ink)}
+  .chip:hover{border-color:#9fb3c4}
+  .chip .i{width:13px;height:13px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .gcard{border:1px solid #dce5ec;border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+  .gcard .gb{padding:24px 24px 16px;flex:1}
+  .gcard h4{font-size:17px;font-weight:600;margin:0 0 10px}
+  .gcard p{font-size:14px;line-height:1.5;color:var(--ink2);margin:0}
+  .gcard .gf{border-top:1px solid #dce5ec;background:#f7f9fc;padding:12px 24px}
+  .expand{display:flex;gap:16px;margin-top:40px;background:#eff5fd;border:1px solid #d8e6f8;border-radius:10px;padding:26px 32px 22px 22px}
+  .expand .i{width:18px;height:18px;color:var(--blue);flex:none;margin-top:1px}
+  .expand b{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+  .expand p{font-size:14px;line-height:1.5;color:var(--ink2);margin:0}
   /* ---------- screens + motion ---------- */
   .screen[hidden]{display:none!important}
   @keyframes scrIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
@@ -154,6 +218,7 @@
   <img class="logo" alt="Palmata from Salesforce" src="data:image/png;base64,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">
   <button class="qnav"><svg class="i"><use href="#zap"/></svg>Quick Navigation<span class="kbd">⌘ K</span></button>
 
+  <div class="nav-main">
   <div class="slabel">STRATEGY MANAGEMENT</div>
   <button class="sitem" data-nav="new-strategy" data-go-step="1"><svg class="i"><use href="#plus"/></svg>New Strategy</button>
   <button class="sitem"><svg class="i"><use href="#target"/></svg>All Strategies</button>
@@ -164,6 +229,16 @@
 
   <div class="slabel">ORGANIZATION</div>
   <button class="sitem org"><svg class="i"><use href="#users"/></svg><span>Organizations<span class="sub">Northern Trail Outfitters (SF)</span></span><svg class="i chev"><use href="#chev"/></svg></button>
+
+  </div>
+  <div class="nav-strat" hidden>
+  <div class="slabel">STRATEGY</div>
+  <button class="sitem active" data-nav="overview"><svg class="i"><use href="#target"/></svg>Overview</button>
+  <button class="sitem"><svg class="i"><use href="#doc"/></svg>Report plans <span class="cnt">4</span></button>
+  <button class="sitem"><svg class="i"><use href="#globe"/></svg>Research</button>
+  <button class="sitem"><svg class="i"><use href="#steps"/></svg>Next steps</button>
+  <button class="sbtn exp"><svg class="i"><use href="#download"/></svg>Export PDF</button>
+  </div>
 
   <div class="spacer"></div>
   <button class="sbtn"><svg class="i"><use href="#map"/></svg>Take the Tour</button>
@@ -233,7 +308,7 @@
           <button class="btn-o" data-go-step="0">Cancel</button>
           <span class="spacer"></span>
           <button class="btn-o dis">Save draft</button>
-          <button class="btn-create" id="btn-create">Create strategy</button>
+          <button class="btn-create" id="btn-create" onclick="goCreate()">Create strategy</button>
         </div>
       </div>
     </div>
@@ -249,6 +324,65 @@
       <button class="tpl-item"><div class="top"><b>Northern Trail Outfitters</b><span>Dec 2</span></div><div class="bd">Demo story: Northern Trail Outfitters has historically been known as a global lifestyle footwear brand, but they are trying to break into serious performance running.</div></button>
       <button class="tpl-item"><div class="top"><b>Northern Trail Outfitters (Old)</b><span>Dec 2</span></div><div class="bd">northerntrailoutfitters.com</div></button>
     </aside>
+  </div>
+</section>
+
+<!-- ================= SCREEN 3: STRATEGY OVERVIEW ================= -->
+<section class="main screen" data-screen="overview" hidden>
+  <div class="mhead">
+    <button class="tog" aria-label="Toggle sidebar"><svg class="i"><use href="#panel"/></svg></button>
+    <div class="crumb"><a>All Strategies</a><span class="sep">/</span><b>Northern Trail Outfitters</b></div>
+    <span class="pill-o"><svg class="i"><use href="#info"/></svg>Strategy Plan</span>
+    <button class="sel">Version 1 (latest)<svg class="i"><use href="#chev"/></svg></button>
+  </div>
+  <div class="obody" id="obody">
+    <div class="ocol">
+      <div class="otitle"><h2>Northern Trail Outfitters</h2><a class="site-link">northerntrailoutfitters.com<svg class="i"><use href="#arrowur"/></svg></a></div>
+      <div class="ometa"><span>4 report plans · 1 Advanced · 3 Basic</span><span>1 market</span><span>Created Dec 2, 2026</span></div>
+
+      <div class="objective">
+        <div class="lbl">Objective</div>
+        <h3>Support Northern Trail Outfitters’ entry into serious performance running through appropriate answer-engine consideration and credible product guidance.</h3>
+        <div class="exec"><svg class="i"><use href="#doc"/></svg>Executive summary</div>
+        <p>Palmata asks answer-engines customer questions about serious performance running, checks answers and recommends content improvements. Start with Where to Start with Palmata, then examine model choice, performance evidence and purchase confidence.</p>
+      </div>
+
+      <div class="three">
+        <div class="tcard"><div class="ibox"><svg class="i"><use href="#help"/></svg></div><h4>What this plan answers</h4><p>When runners describe their needs, do answer-engines introduce NTO appropriately, select suitable models and provide credible evidence and purchase guidance?</p></div>
+        <div class="tcard"><div class="ibox"><svg class="i"><use href="#branch"/></svg></div><h4>Decisions this supports</h4><p>Decide which product facts to clarify, performance claims to substantiate, intended-use limits to publish and purchase information to improve before expanding running positioning.</p></div>
+        <div class="tcard"><div class="ibox"><svg class="i"><use href="#grid"/></svg></div><h4>What each report covers</h4><p>Separate reports follow consumer decisions: category consideration, model choice, evidence credibility and ordering confidence. One brand is assessed; runner experience, distance and terrain remain within the relevant report.</p></div>
+      </div>
+
+      <div class="h3row" id="rollout"><h3>Rollout plan</h3><span class="badge-n">3</span></div>
+      <div class="tl">
+        <div class="tli" id="tl1"><span class="num on">1</span><div class="tlc"><h4>Where to Start with Palmata</h4>
+          <p>Read broad-to-specialist consideration across the existing running panel. Deliver answer examples and a gap register separating factual, suitability, evidence and unexplained findings.</p>
+          <div class="ktable"><div class="krow"><span class="k">Scope</span><span class="v">Running Category Consideration preserves the completed running baseline, its original twelve topics, scores and unspecified markets.</span></div>
+            <div class="krow"><span class="k">1 report plan</span><span class="chips"><span class="chip"><svg class="i"><use href="#filesearch"/></svg>Running Category Consideration</span></span></div>
+            <div class="krow"><span class="k">Move on when</span><span class="v">The priority and point of contact are agreed, and baseline findings identify the consequential questions to investigate.</span></div></div></div></div>
+        <div class="tli"><span class="num">2</span><div class="tlc"><h4>Model choice and credible evidence</h4>
+          <p>Test model shortlists and intended-use limits, then reconcile consequential claims with specifications, testing, reviews and testimony. Deliver product-page corrections and evidence priorities.</p>
+          <div class="ktable"><div class="krow"><span class="k">Scope</span><span class="v">Running Model Choice and Running Evidence and Attribution; United States customer questions in English.</span></div>
+            <div class="krow"><span class="k">2 report plans</span><span class="chips"><span class="chip"><svg class="i"><use href="#filesearch"/></svg>Running Model Choice</span><span class="chip"><svg class="i"><use href="#filesearch"/></svg>Running Evidence and Attribution</span></span></div>
+            <div class="krow"><span class="k">Move on when</span><span class="v">Model guidance and consequential claims have documented support, explicit limits or clearly recorded unknowns.</span></div></div></div></div>
+        <div class="tli"><span class="num">3</span><div class="tlc"><h4>Purchase confidence and reassessment</h4>
+          <p>Check sizing, sellers, stock, delivered cost, returns and defect support. Deliver purchase-information fixes, then distinguish subsequent answer changes from business outcomes.</p>
+          <div class="ktable"><div class="krow"><span class="k">Scope</span><span class="v">Running Purchase Confidence; United States customer questions in English, followed by targeted reassessment after changes.</span></div>
+            <div class="krow"><span class="k">1 report plan</span><span class="chips"><span class="chip"><svg class="i"><use href="#filesearch"/></svg>Running Purchase Confidence</span></span></div>
+            <div class="krow"><span class="k">Move on when</span><span class="v">Recheck after changes. Add countries or languages when evidence changes the buying decision.</span></div></div></div></div>
+      </div>
+
+      <div class="h3row" id="plans"><h3>Where to Start with Palmata → choice, evidence and purchase confidence</h3><span class="badge-n">4</span></div>
+      <div class="grid2">
+        <div class="gcard"><div class="gb"><h4>Where to Start with Palmata</h4><p>Establish where NTO earns appropriate running consideration before choosing which product, evidence or purchase gaps need action.</p></div><div class="gf"><span class="chip"><svg class="i"><use href="#filesearch"/></svg>Running Category Consideration</span></div></div>
+        <div class="gcard"><div class="gb"><h4>Running Model Choice</h4><p>Can answers select a suitable model for daily runs, distance, speed, terrain and training value—and explain when another shoe fits better?</p></div><div class="gf"><span class="chip"><svg class="i"><use href="#filesearch"/></svg>Running Model Choice</span></div></div>
+        <div class="gcard"><div class="gb"><h4>Running Evidence and Attribution</h4><p>Which specifications, tests, reviews and runner accounts substantiate performance claims, and which support or injury claims need limits?</p></div><div class="gf"><span class="chip"><svg class="i"><use href="#filesearch"/></svg>Running Evidence and Attribution</span></div></div>
+        <div class="gcard"><div class="gb"><h4>Running Purchase Confidence</h4><p>Can runners resolve sizing, authentic stock, delivered cost, returns and defect support well enough to make an informed order decision?</p></div><div class="gf"><span class="chip"><svg class="i"><use href="#filesearch"/></svg>Running Purchase Confidence</span></div></div>
+      </div>
+
+      <div class="expand"><svg class="i"><use href="#rocket"/></svg><div><b>Expand the program</b>
+        <p>The proposed program follows distinct decisions, not a report-count target. Revisit the same questions after material content changes. Defer non-running lifestyle, wholesale and standalone responsible-purchase work as outside running entry. Defer Netherlands, Belgium, Germany, France and United Kingdom expansion until a local decision, audience use, product access and language continuity justify it. No exploratory language panel starts now; any later test stays within the evidenced journey.</p></div></div>
+    </div>
   </div>
 </section>
 
@@ -272,6 +406,15 @@
   <symbol id="arrowur" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
   <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
   <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="globe" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M3 11h16M11 3c2.2 2.4 3.3 5 3.3 8s-1.1 5.6-3.3 8c-2.2-2.4-3.3-5-3.3-8S8.8 5.4 11 3Z"/><circle cx="18" cy="18" r="2.5"/><path d="m20 20 1.5 1.5"/></symbol>
+  <symbol id="steps" viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10M4 6l1 1 2-2M4 12l1 1 2-2M4 18h2"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></symbol>
+  <symbol id="branch" viewBox="0 0 24 24"><circle cx="7" cy="5" r="2"/><circle cx="7" cy="19" r="2"/><circle cx="17" cy="7" r="2"/><path d="M7 7v10M17 9c0 4-4 4-9 7"/></symbol>
+  <symbol id="grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></symbol>
+  <symbol id="rocket" viewBox="0 0 24 24"><path d="M14 4c3-1.5 6-1 6-1s.5 3-1 6l-6 6-4-4Z"/><path d="M9 11H5l3-3h4M13 15v4l3-3v-4M7 17c-1 1-1.5 3-1.5 3s2-.5 3-1.5"/></symbol>
+  <symbol id="filesearch" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6Z"/><path d="M14 3v4h4"/><circle cx="11.5" cy="13.5" r="2.5"/><path d="m13.5 15.5 2 2"/></symbol>
   <symbol id="kebab" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="12" cy="19" r="1.2" fill="currentColor"/></symbol>
 </svg>
 
@@ -292,8 +435,10 @@ function show(screen) {
     if (el) { el.classList.remove('enter'); void el.offsetWidth; el.classList.add('enter'); }
     lastScreen = screen;
   }
-  const titles = { reports: 'Reports', strategy: 'New Strategy' };
-  const nav = { reports: 'all-reports', strategy: 'new-strategy' }[screen];
+  const titles = { reports: 'Reports', strategy: 'New Strategy', overview: 'Northern Trail Outfitters' };
+  const nav = { reports: 'all-reports', strategy: 'new-strategy', overview: 'overview' }[screen];
+  const strat = screen === 'overview';
+  if (q('.nav-strat').hidden === strat) { q('.nav-strat').hidden = !strat; q('.nav-main').hidden = strat; }
   document.querySelectorAll('[data-nav]').forEach(b => b.classList.toggle('active', b.dataset.nav === nav));
   document.title = (titles[screen] || 'Palmata') + ' – Palmata';
 }
@@ -330,12 +475,26 @@ document.addEventListener('keydown', e => {
 });
 document.addEventListener('beforeinput', e => { if (e.target.dataset && e.target.dataset.type) e.preventDefault(); });
 
+function scrollToY(el, top, ms = 900) {
+  const max = el.scrollHeight - el.clientHeight, from = el.scrollTop, to = Math.max(0, Math.min(top, max));
+  if (Math.abs(to - from) < 4) return Promise.resolve();
+  return new Promise(res => { const t0 = performance.now();
+    (function f(t) { const k = Math.min(1, (t - t0) / ms), e = k < .5 ? 4*k*k*k : 1 - Math.pow(-2*k + 2, 3) / 2;
+      el.scrollTop = from + (to - from) * e; k < 1 ? requestAnimationFrame(f) : res(); })(t0); });
+}
+const ob = () => q('#obody');
+const yOf = sel => q(sel).getBoundingClientRect().top - ob().getBoundingClientRect().top + ob().scrollTop - 24;   // position inside the overview scroller
+function goCreate() { if (q('#btn-create').classList.contains('ready')) playStep(5); }
+
 const STEPS = [
   /* 0 */ { screen: 'reports' },
   /* 1 */ { screen: 'strategy', press: '#btn-new-report', set: () => fillFields(0) },
   /* 2 */ { screen: 'strategy', press: '[data-type="brand"]',    set: () => fillFields(1), play: a => typeInto('brand', a) },
   /* 3 */ { screen: 'strategy', press: '[data-type="domain"]',   set: () => fillFields(2), play: a => typeInto('domain', a) },
   /* 4 */ { screen: 'strategy', press: '[data-type="guidance"]', set: () => fillFields(3), play: a => typeInto('guidance', a) },
+  /* 5 */ { screen: 'overview', press: '#btn-create', set: () => { fillFields(3); ob().scrollTop = 0; } },
+  /* 6 */ { screen: 'overview', set: () => ob().scrollTop = yOf('#tl1'), play: () => scrollToY(ob(), yOf('#tl1')) },
+  /* 7 */ { screen: 'overview', set: () => ob().scrollTop = 99999, play: () => scrollToY(ob(), 99999, 1100) },
 ];
 
 function resetAll() { fillFields(0); }

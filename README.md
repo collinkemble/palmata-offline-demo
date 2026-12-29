@@ -17,6 +17,9 @@ On the New Strategy form, click a field and press any key: the preset value type
 | 3 | Brand typed | |
 | 4 | Domain typed | |
 | 5 | Strategy guidance typed | |
+| 6 | Strategy overview (from Create strategy) | `reference/03-overview-1.png` |
+| 7 | Scrolls to Rollout plan | `reference/03-overview-2.png` |
+| 8 | Scrolls to report plans + Expand the program | `reference/03-overview-3.png` |
 
 ## Hosting (Heroku)
 `server.js`, `package.json` and `Procfile` provide a tiny Node static server with no dependencies.
