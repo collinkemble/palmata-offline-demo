@@ -21,6 +21,7 @@ On the New Strategy form, click a field and press any key: the preset value type
 | 7 | Scrolls to Rollout plan | `reference/03-overview-2.png` |
 | 8 | Scrolls to report plans + Expand the program | `reference/03-overview-3.png` |
 | 9 | Report plans, top plan selected (clicking any plan on the Overview opens this page scrolled to that plan) | `reference/04-report-plans-1.png`, `reference/04-report-plans-2.png` |
+| 10 | Brand Perception report (from Create report): 3-second loader, then the report | `reference/05-brand-perception.png` |
 
 ## Hosting (Heroku)
 `server.js`, `package.json` and `Procfile` provide a tiny Node static server with no dependencies.
