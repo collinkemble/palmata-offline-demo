@@ -726,7 +726,7 @@ function selectPlan(key, animate) {
 }
 // clicking any report plan chip on the overview (or "Report plans" in the menu)
 async function openPlan(key) {
-  RUN++; STEP = 8; show('plans'); history.replaceState(null, '', '#step-8');
+  RUN++; STEP = 8; PLAN = key; show('plans'); syncUrl();
   pb().scrollTop = 0; selectPlan(key, false); pb().scrollTop = 0;
   await wait(350); selectPlan(key, true);
 }
@@ -761,15 +761,14 @@ function setStep(i) {                 // jump straight to step i (← key, resta
   RUN++; STEP = i;
   if (i === 0) resetAll();
   const s = STEPS[i]; show(s.screen); if (s.set) s.set();
-  history.replaceState(null, '', i ? '#step-' + i : location.pathname + location.search);
+  syncUrl();
 }
 async function playStep(i) {          // move forward to step i with its click + animation
   const my = ++RUN, alive = () => my === RUN;
   const s = STEPS[i];
   if (s.press) { const el = q(s.press); if (el) { el.classList.add('kb-press'); await wait(260); el.classList.remove('kb-press'); } }
   if (!alive()) return;
-  STEP = i; show(s.screen);
-  history.replaceState(null, '', '#step-' + i);
+  STEP = i; show(s.screen); syncUrl();
   if (s.play) await s.play(alive); else if (s.set) s.set();
 }
 
@@ -795,8 +794,36 @@ addEventListener('keydown', e => {
   else if (STEP > 0) setStep(STEP - 1);
 });
 
-// start (supports #step-n links)
-{ const m = location.hash.match(/step-(\d+)/); setStep(m && STEPS[+m[1]] ? +m[1] : 0); }
+// ---------- semantic URLs + browser Back/Forward ----------
+// One history entry per screen (typing/scrolling inside a screen doesn't add entries).
+const URLS = { reports: '', strategy: 'new-strategy', overview: 'strategy-overview', plans: 'report-plans', report: 'brand-perception' };
+const PLAN_SLUG = { cat: 'running-category-consideration', model: 'running-model-choice', evidence: 'running-evidence-and-attribution', purchase: 'running-purchase-confidence' };
+let fromHistory = false;
+function urlFor() {
+  const scr = STEPS[STEP].screen;
+  let id = URLS[scr];
+  if (scr === 'plans') id += '/' + PLAN_SLUG[PLAN];
+  return id ? '#' + id : location.pathname + location.search;
+}
+function syncUrl() {
+  if (fromHistory) return;
+  const want = urlFor(), wantHash = want.startsWith('#') ? want : '';
+  if ((location.hash || '') !== wantHash) history.pushState(null, '', want);
+}
+function applyUrl() {                     // URL -> screen (initial load, Back, Forward)
+  const [scr, sub] = location.hash.slice(1).split('/');
+  const filled = FIELD_ORDER.filter(k => fld(k).value).length;
+  const map = { '': 0, 'reports': 0, 'new-strategy': 1 + filled, 'strategy-overview': 5, 'report-plans': 8, 'brand-perception': 9 };
+  let step = map[scr] !== undefined ? map[scr] : 0;
+  if (step === 1 + filled && step > 4) step = 4;
+  fromHistory = true;
+  if (scr === 'report-plans') { const key = Object.keys(PLAN_SLUG).find(k => PLAN_SLUG[k] === sub) || 'cat'; setStep(8); selectPlan(key, false); }
+  else setStep(step);
+  fromHistory = false;
+}
+addEventListener('popstate', applyUrl);
+{ const m = location.hash.match(/step-(\d+)/);
+  if (m && STEPS[+m[1]]) { setStep(+m[1]); history.replaceState(null, '', urlFor()); } else applyUrl(); }
 
 // Download button: only shown inside the preview panel, never in the saved file
 if (window.self !== window.top) {
