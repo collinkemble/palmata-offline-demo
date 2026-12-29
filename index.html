@@ -139,7 +139,7 @@
   .nav-main,.nav-strat{animation:fadeUp .3s ease-out}
   .nav-main[hidden],.nav-strat[hidden]{display:none}
   .cnt{display:inline-grid;place-items:center;min-width:22px;height:20px;padding:0 6px;border-radius:10px;background:#e7f2fd;color:var(--blue);font-size:12px;font-weight:600;margin-left:4px}
-  .sitem.active .cnt{background:rgba(255,255,255,.25);color:#fff}
+  .sitem.active .cnt{background:#fff;color:var(--blue)}
   .sbtn.exp{margin-top:2px}
   .crumb{display:flex;align-items:center;gap:8px;font-size:14.5px;flex:1}
   .crumb a{color:var(--ink2);cursor:pointer}
@@ -198,6 +198,31 @@
   .expand .i{width:18px;height:18px;color:var(--blue);flex:none;margin-top:1px}
   .expand b{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
   .expand p{font-size:14px;line-height:1.5;color:var(--ink2);margin:0}
+
+  /* ---------- SCREEN 4: report plans ---------- */
+  .chip[data-plan]{cursor:pointer}
+  .rp-label{font-size:12.5px;font-weight:500;letter-spacing:.04em;color:var(--ink2);margin:40px 0 10px}
+  .rp-lead{font-size:20px;font-weight:600;margin:0 0 50px;line-height:1.35}
+  .plan{background:#f7f9fc;border:1.5px solid #dce5ec;border-radius:10px;padding:18px 18px 14px 17px;margin-bottom:16px;transition:border-color .3s,box-shadow .3s}
+  .plan.selected{border:2px solid var(--blue);padding:17.5px 17.5px 13.5px 16.5px;box-shadow:0 0 0 3px rgba(23,112,229,.08)}
+  .ph{display:flex;align-items:center;gap:10px}
+  .ph h4{font-size:17px;font-weight:600;margin:0}
+  .mk{font-size:11px;color:var(--blue);background:#e7f2fd;border-radius:4px;padding:2px 5px}
+  .ph .spacer{flex:1}
+  .pill-d{display:flex;align-items:center;gap:5px;height:24px;padding:0 9px;border:1px dashed #b6c1ca;border-radius:12px;font-size:12.5px;color:var(--ink2);background:#fff}
+  .pill-d .i,.pill-r .i{width:12px;height:12px}
+  .pill-r{display:flex;align-items:center;gap:5px;height:24px;padding:0 9px;border:1px solid var(--line2);border-radius:12px;font-size:12.5px;color:var(--ink2);background:#fff}
+  .pdesc{font-size:14.5px;line-height:1.5;color:var(--ink2);margin:8px 0 10px;max-width:640px}
+  .why{background:#fff;border:1px solid #dce5ec;border-radius:8px;padding:14px 20px 12px 15px;font-size:13.5px;line-height:1.45;color:var(--ink2)}
+  .why p{margin:0 0 8px}
+  .why b{color:var(--ink);font-weight:600}
+  .prow{display:grid;grid-template-columns:84px 1fr;gap:12px;margin-top:10px}
+  .prow .k{font-size:13px;font-weight:500;color:var(--ink2);padding-top:6px}
+  .prow .cs{display:flex;flex-wrap:wrap;gap:6px}
+  .tchip{display:inline-flex;align-items:center;height:28px;padding:0 9px;border:1px solid #dce5ec;border-radius:5px;background:#fff;font-size:13px;color:var(--ink)}
+  .pf{display:flex;align-items:center;justify-content:space-between;margin-top:14px}
+  .pf span{font-size:12.5px;color:#8a919c}
+  .pf .btn-blue{height:34px}
   /* ---------- screens + motion ---------- */
   .screen[hidden]{display:none!important}
   @keyframes scrIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
@@ -233,8 +258,8 @@
   </div>
   <div class="nav-strat" hidden>
   <div class="slabel">STRATEGY</div>
-  <button class="sitem active" data-nav="overview"><svg class="i"><use href="#target"/></svg>Overview</button>
-  <button class="sitem"><svg class="i"><use href="#doc"/></svg>Report plans <span class="cnt">4</span></button>
+  <button class="sitem active" data-nav="overview" data-go-step="5"><svg class="i"><use href="#target"/></svg>Overview</button>
+  <button class="sitem" data-nav="report-plans" onclick="openPlan('cat')"><svg class="i"><use href="#doc"/></svg>Report plans <span class="cnt">4</span></button>
   <button class="sitem"><svg class="i"><use href="#globe"/></svg>Research</button>
   <button class="sitem"><svg class="i"><use href="#steps"/></svg>Next steps</button>
   <button class="sbtn exp"><svg class="i"><use href="#download"/></svg>Export PDF</button>
@@ -358,30 +383,80 @@
         <div class="tli" id="tl1"><span class="num on">1</span><div class="tlc"><h4>Where to Start with Palmata</h4>
           <p>Read broad-to-specialist consideration across the existing running panel. Deliver answer examples and a gap register separating factual, suitability, evidence and unexplained findings.</p>
           <div class="ktable"><div class="krow"><span class="k">Scope</span><span class="v">Running Category Consideration preserves the completed running baseline, its original twelve topics, scores and unspecified markets.</span></div>
-            <div class="krow"><span class="k">1 report plan</span><span class="chips"><span class="chip"><svg class="i"><use href="#filesearch"/></svg>Running Category Consideration</span></span></div>
+            <div class="krow"><span class="k">1 report plan</span><span class="chips"><span class="chip" data-plan="cat"><svg class="i"><use href="#filesearch"/></svg>Running Category Consideration</span></span></div>
             <div class="krow"><span class="k">Move on when</span><span class="v">The priority and point of contact are agreed, and baseline findings identify the consequential questions to investigate.</span></div></div></div></div>
         <div class="tli"><span class="num">2</span><div class="tlc"><h4>Model choice and credible evidence</h4>
           <p>Test model shortlists and intended-use limits, then reconcile consequential claims with specifications, testing, reviews and testimony. Deliver product-page corrections and evidence priorities.</p>
           <div class="ktable"><div class="krow"><span class="k">Scope</span><span class="v">Running Model Choice and Running Evidence and Attribution; United States customer questions in English.</span></div>
-            <div class="krow"><span class="k">2 report plans</span><span class="chips"><span class="chip"><svg class="i"><use href="#filesearch"/></svg>Running Model Choice</span><span class="chip"><svg class="i"><use href="#filesearch"/></svg>Running Evidence and Attribution</span></span></div>
+            <div class="krow"><span class="k">2 report plans</span><span class="chips"><span class="chip" data-plan="model"><svg class="i"><use href="#filesearch"/></svg>Running Model Choice</span><span class="chip" data-plan="evidence"><svg class="i"><use href="#filesearch"/></svg>Running Evidence and Attribution</span></span></div>
             <div class="krow"><span class="k">Move on when</span><span class="v">Model guidance and consequential claims have documented support, explicit limits or clearly recorded unknowns.</span></div></div></div></div>
         <div class="tli"><span class="num">3</span><div class="tlc"><h4>Purchase confidence and reassessment</h4>
           <p>Check sizing, sellers, stock, delivered cost, returns and defect support. Deliver purchase-information fixes, then distinguish subsequent answer changes from business outcomes.</p>
           <div class="ktable"><div class="krow"><span class="k">Scope</span><span class="v">Running Purchase Confidence; United States customer questions in English, followed by targeted reassessment after changes.</span></div>
-            <div class="krow"><span class="k">1 report plan</span><span class="chips"><span class="chip"><svg class="i"><use href="#filesearch"/></svg>Running Purchase Confidence</span></span></div>
+            <div class="krow"><span class="k">1 report plan</span><span class="chips"><span class="chip" data-plan="purchase"><svg class="i"><use href="#filesearch"/></svg>Running Purchase Confidence</span></span></div>
             <div class="krow"><span class="k">Move on when</span><span class="v">Recheck after changes. Add countries or languages when evidence changes the buying decision.</span></div></div></div></div>
       </div>
 
       <div class="h3row" id="plans"><h3>Where to Start with Palmata → choice, evidence and purchase confidence</h3><span class="badge-n">4</span></div>
       <div class="grid2">
-        <div class="gcard"><div class="gb"><h4>Where to Start with Palmata</h4><p>Establish where NTO earns appropriate running consideration before choosing which product, evidence or purchase gaps need action.</p></div><div class="gf"><span class="chip"><svg class="i"><use href="#filesearch"/></svg>Running Category Consideration</span></div></div>
-        <div class="gcard"><div class="gb"><h4>Running Model Choice</h4><p>Can answers select a suitable model for daily runs, distance, speed, terrain and training value—and explain when another shoe fits better?</p></div><div class="gf"><span class="chip"><svg class="i"><use href="#filesearch"/></svg>Running Model Choice</span></div></div>
-        <div class="gcard"><div class="gb"><h4>Running Evidence and Attribution</h4><p>Which specifications, tests, reviews and runner accounts substantiate performance claims, and which support or injury claims need limits?</p></div><div class="gf"><span class="chip"><svg class="i"><use href="#filesearch"/></svg>Running Evidence and Attribution</span></div></div>
-        <div class="gcard"><div class="gb"><h4>Running Purchase Confidence</h4><p>Can runners resolve sizing, authentic stock, delivered cost, returns and defect support well enough to make an informed order decision?</p></div><div class="gf"><span class="chip"><svg class="i"><use href="#filesearch"/></svg>Running Purchase Confidence</span></div></div>
+        <div class="gcard"><div class="gb"><h4>Where to Start with Palmata</h4><p>Establish where NTO earns appropriate running consideration before choosing which product, evidence or purchase gaps need action.</p></div><div class="gf"><span class="chip" data-plan="cat"><svg class="i"><use href="#filesearch"/></svg>Running Category Consideration</span></div></div>
+        <div class="gcard"><div class="gb"><h4>Running Model Choice</h4><p>Can answers select a suitable model for daily runs, distance, speed, terrain and training value—and explain when another shoe fits better?</p></div><div class="gf"><span class="chip" data-plan="model"><svg class="i"><use href="#filesearch"/></svg>Running Model Choice</span></div></div>
+        <div class="gcard"><div class="gb"><h4>Running Evidence and Attribution</h4><p>Which specifications, tests, reviews and runner accounts substantiate performance claims, and which support or injury claims need limits?</p></div><div class="gf"><span class="chip" data-plan="evidence"><svg class="i"><use href="#filesearch"/></svg>Running Evidence and Attribution</span></div></div>
+        <div class="gcard"><div class="gb"><h4>Running Purchase Confidence</h4><p>Can runners resolve sizing, authentic stock, delivered cost, returns and defect support well enough to make an informed order decision?</p></div><div class="gf"><span class="chip" data-plan="purchase"><svg class="i"><use href="#filesearch"/></svg>Running Purchase Confidence</span></div></div>
       </div>
 
       <div class="expand"><svg class="i"><use href="#rocket"/></svg><div><b>Expand the program</b>
         <p>The proposed program follows distinct decisions, not a report-count target. Revisit the same questions after material content changes. Defer non-running lifestyle, wholesale and standalone responsible-purchase work as outside running entry. Defer Netherlands, Belgium, Germany, France and United Kingdom expansion until a local decision, audience use, product access and language continuity justify it. No exploratory language panel starts now; any later test stays within the evidenced journey.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SCREEN 4: REPORT PLANS ================= -->
+<section class="main screen" data-screen="plans" hidden>
+  <div class="mhead">
+    <button class="tog" aria-label="Toggle sidebar"><svg class="i"><use href="#panel"/></svg></button>
+    <div class="crumb"><a>All Strategies</a><span class="sep">/</span><b>Northern Trail Outfitters</b></div>
+    <span class="pill-o"><svg class="i"><use href="#info"/></svg>Strategy Plan</span>
+    <button class="sel">Version 1 (latest)<svg class="i"><use href="#chev"/></svg></button>
+  </div>
+  <div class="obody" id="pbody">
+    <div class="ocol">
+      <div class="otitle" style="margin-top:28px"><h2>Northern Trail Outfitters</h2><a class="site-link">northerntrailoutfitters.com<svg class="i"><use href="#arrowur"/></svg></a></div>
+      <div class="ometa"><span>4 report plans · 1 Advanced · 3 Basic</span><span>1 market</span><span>Created Dec 2, 2026</span></div>
+      <div class="rp-label">REPORT PLANS</div>
+      <h3 class="rp-lead">Each report plan is a saved report setup. Open Report Plan to review it, then create the report.</h3>
+      <div class="plan" data-plan-card="cat">
+        <div class="ph"><h4>Running Category Consideration</h4><span class="spacer"></span><span class="pill-d"><svg class="i"><use href="#doc"/></svg>No report yet</span><span class="pill-r"><svg class="i"><use href="#info"/></svg>Report Plan</span></div>
+        <p class="pdesc">Do answer-engines appropriately consider NTO across everyday and specialist running needs, and which gaps deserve follow-up?</p>
+        <div class="why"><p><b>Why this report:</b> NTO needs a category-wide starting point to prioritize its performance-running entry before investigating individual models, claim evidence or order decisions.</p><p style="margin:0"><b>Why Advanced Report:</b> Retain the completed visibility report and its twelve original topics to preserve the broad-to-specialist baseline.</p></div>
+        <div class="prow"><span class="k">Topics</span><span class="cs"><span class="tchip">Performance Running Shoes</span><span class="tchip">Beginner Running Shoes</span><span class="tchip">Lifestyle Running Shoes</span><span class="tchip">Long-Distance Training</span><span class="tchip">Running Shoe Value</span><span class="tchip">+7 more</span></span></div>
+        <div class="prow"><span class="k">Audience</span><span class="cs"><span class="tchip">Runners exploring brands for everyday training</span><span class="tchip">Runners comparing brands for distance, speed or terrain needs</span><span class="tchip">Existing NTO customers considering running footwear</span></span></div>
+        <div class="pf"><span>Advanced Report · 12 topics · Where to Start with Palmata</span><button class="btn-blue">Create report</button></div>
+      </div>
+      <div class="plan" data-plan-card="model">
+        <div class="ph"><h4>Running Model Choice</h4><span class="mk">1 market · one report</span><span class="spacer"></span><span class="pill-d"><svg class="i"><use href="#doc"/></svg>No report yet</span><span class="pill-r"><svg class="i"><use href="#info"/></svg>Report Plan</span></div>
+        <p class="pdesc">Do neutral running needs and explicit shoe requests lead to appropriate NTO model choices, alternatives and intended-use limits?</p>
+        <div class="why"><p><b>Why this report:</b> A category mention does not establish that an answer can select an appropriate model or explain when another shoe is preferable.</p><p style="margin:0"><b>Why Basic Report:</b> Five intents distinguish daily training, long runs, speed work, terrain and performance value within one model-selection decision.</p></div>
+        <div class="prow"><span class="k">Topics</span><span class="cs"><span class="tchip">Daily Training Model Choice</span><span class="tchip">Long-Run Model Choice</span><span class="tchip">Speed Training and Race Selection</span><span class="tchip">Road and Trail Model Suitability</span><span class="tchip">Performance Value and Shoe Rotation</span></span></div>
+        <div class="prow"><span class="k">Audience</span><span class="cs"><span class="tchip">Runners shortlisting shoes for a defined training need</span><span class="tchip">Existing NTO customers considering a running model</span></span></div>
+        <div class="pf"><span>Basic Report · 5 topics · Running Model Choice</span><button class="btn-blue">Create report</button></div>
+      </div>
+      <div class="plan" data-plan-card="evidence">
+        <div class="ph"><h4>Running Evidence and Attribution</h4><span class="mk">1 market · one report</span><span class="spacer"></span><span class="pill-d"><svg class="i"><use href="#doc"/></svg>No report yet</span><span class="pill-r"><svg class="i"><use href="#info"/></svg>Report Plan</span></div>
+        <p class="pdesc">Which sources support or challenge NTO performance claims in neutral and recommendation answers, and what can they explain about inclusion or omission?</p>
+        <div class="why"><p><b>Why this report:</b> Source-level reconciliation supports a different decision: which claims to correct, substantiate or qualify before expanding performance positioning.</p><p style="margin:0"><b>Why Basic Report:</b> Five distinct intents cover specifications, performance testing, independent comparisons, runner testimony and health-related evidence within one focused credibility decision.</p></div>
+        <div class="prow"><span class="k">Topics</span><span class="cs"><span class="tchip">Performance Claim Verification</span><span class="tchip">Running Performance Test Evidence</span><span class="tchip">Independent Reviews &amp; Comparisons</span><span class="tchip">Runner Testimony Credibility</span><span class="tchip">Support and Injury Claim Evidence</span></span></div>
+        <div class="prow"><span class="k">Audience</span><span class="cs"><span class="tchip">Performance-focused runners seeking substantiation</span><span class="tchip">Runners assessing conflicting product claims and reviews</span></span></div>
+        <div class="pf"><span>Basic Report · 5 topics · Running Evidence and Attribution</span><button class="btn-blue">Create report</button></div>
+      </div>
+      <div class="plan" data-plan-card="purchase">
+        <div class="ph"><h4>Running Purchase Confidence</h4><span class="mk">1 market · one report</span><span class="spacer"></span><span class="pill-d"><svg class="i"><use href="#doc"/></svg>No report yet</span><span class="pill-r"><svg class="i"><use href="#info"/></svg>Report Plan</span></div>
+        <p class="pdesc">Do neutral fit and purchase questions versus explicit buying requests yield accurate NTO sizing, access, delivered-cost and aftercare guidance?</p>
+        <div class="why"><p><b>Why this report:</b> A suitable shoe may still be an impractical purchase when fit, stock, delivery or support terms are unclear.</p><p style="margin:0"><b>Why Basic Report:</b> Five distinct intents suit this focus-report because sizing, seller access, delivered cost, returns and warranty coverage each change the order decision.</p></div>
+        <div class="prow"><span class="k">Topics</span><span class="cs"><span class="tchip">Running Shoe Sizing and Fit</span><span class="tchip">Authentic Sellers and Size Availability</span><span class="tchip">Delivered Cost and Arrival</span><span class="tchip">Fit Trials, Returns and Exchanges</span><span class="tchip">Warranty and Defect Support</span></span></div>
+        <div class="prow"><span class="k">Audience</span><span class="cs"><span class="tchip">First-time NTO running-shoe buyers</span><span class="tchip">Brand-switching runners concerned about fit</span><span class="tchip">Purchase-ready shoppers comparing sellers and purchase protections</span></span></div>
+        <div class="pf"><span>Basic Report · 5 topics · Running Purchase Confidence</span><button class="btn-blue">Create report</button></div>
+      </div>
     </div>
   </div>
 </section>
@@ -435,9 +510,9 @@ function show(screen) {
     if (el) { el.classList.remove('enter'); void el.offsetWidth; el.classList.add('enter'); }
     lastScreen = screen;
   }
-  const titles = { reports: 'Reports', strategy: 'New Strategy', overview: 'Northern Trail Outfitters' };
-  const nav = { reports: 'all-reports', strategy: 'new-strategy', overview: 'overview' }[screen];
-  const strat = screen === 'overview';
+  const titles = { reports: 'Reports', strategy: 'New Strategy', overview: 'Northern Trail Outfitters', plans: 'Report plans' };
+  const nav = { reports: 'all-reports', strategy: 'new-strategy', overview: 'overview', plans: 'report-plans' }[screen];
+  const strat = screen === 'overview' || screen === 'plans';
   if (q('.nav-strat').hidden === strat) { q('.nav-strat').hidden = !strat; q('.nav-main').hidden = strat; }
   document.querySelectorAll('[data-nav]').forEach(b => b.classList.toggle('active', b.dataset.nav === nav));
   document.title = (titles[screen] || 'Palmata') + ' – Palmata';
@@ -488,6 +563,23 @@ const ob = () => q('#obody');
 const yOf = sel => q(sel).getBoundingClientRect().top - ob().getBoundingClientRect().top + ob().scrollTop - 24;   // position inside the overview scroller
 function goCreate() { if (q('#btn-create').classList.contains('ready')) playStep(5); }
 
+const pb = () => q('#pbody');
+let PLAN = 'cat';
+function selectPlan(key, animate) {
+  PLAN = key;
+  document.querySelectorAll('[data-plan-card]').forEach(c => c.classList.toggle('selected', c.dataset.planCard === key));
+  const card = q(`[data-plan-card="${key}"]`);
+  const y = key === 'cat' ? 0 : card.getBoundingClientRect().top - pb().getBoundingClientRect().top + pb().scrollTop - 24;
+  if (animate) return scrollToY(pb(), y, 800); pb().scrollTop = y;
+}
+// clicking any report plan chip on the overview (or "Report plans" in the menu)
+async function openPlan(key) {
+  RUN++; STEP = 8; show('plans'); history.replaceState(null, '', '#step-8');
+  pb().scrollTop = 0; selectPlan(key, false); pb().scrollTop = 0;
+  await wait(350); selectPlan(key, true);
+}
+document.addEventListener('click', e => { const c = e.target.closest('[data-plan]'); if (c) openPlan(c.dataset.plan); });
+
 const STEPS = [
   /* 0 */ { screen: 'reports' },
   /* 1 */ { screen: 'strategy', press: '#btn-new-report', set: () => fillFields(0) },
@@ -497,6 +589,7 @@ const STEPS = [
   /* 5 */ { screen: 'overview', press: '#btn-create', set: () => { fillFields(3); ob().scrollTop = 0; } },
   /* 6 */ { screen: 'overview', set: () => ob().scrollTop = yOf('#tl1'), play: () => scrollToY(ob(), yOf('#tl1')) },
   /* 7 */ { screen: 'overview', set: () => ob().scrollTop = 99999, play: () => scrollToY(ob(), 99999, 1100) },
+  /* 8 */ { screen: 'plans', press: '.gcard [data-plan="cat"]', set: () => selectPlan('cat', false), play: async () => { pb().scrollTop = 0; selectPlan('cat', false); } },
 ];
 
 function resetAll() { fillFields(0); }
