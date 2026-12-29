@@ -386,7 +386,9 @@
   .pfoot{font-size:11.5px;color:var(--ink2);margin-top:6px}
   .pfoot .tr{color:#d92a4a}.pfoot .ld{color:#15803d}
 
-  .cl{cursor:default;transition:box-shadow .1s}
+  .cl{cursor:pointer;transition:box-shadow .1s}
+  .pcard{transition:border-color .3s,box-shadow .3s}
+  .pcard.flash{border-color:var(--blue);box-shadow:0 0 0 3px rgba(23,112,229,.15)}
   .cl.colhi{box-shadow:0 0 0 1.5px #fff,0 0 0 3px var(--blue)}
   .htip{position:fixed;z-index:60;width:auto;max-width:470px;background:#fff;border:1px solid var(--line2);border-radius:8px;box-shadow:0 8px 24px rgba(29,33,41,.14);
         padding:10px 14px 12px;font-size:13.5px;line-height:1.5;color:var(--ink2);pointer-events:none;opacity:0;transition:opacity .12s}
@@ -1032,6 +1034,16 @@ document.addEventListener('click', e => { if (e.target.closest('[data-close-filt
 document.addEventListener('click', e => { if (e.target.closest('[data-clear-filter]')) { setView('all', true); if (STEP > 10) STEP = 10; } });
 // today's date wherever the report date is shown
 document.querySelectorAll('.today').forEach(el => el.textContent = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }));
+
+// ---- heat map click: jump to the matching prompt card ----
+document.addEventListener('click', e => {
+  const c = e.target.closest('.heat .cl[data-k]'); if (!c) return;
+  const box = q('#tdbody'), p = (c.dataset.p || '').trim();
+  const card = [...document.querySelectorAll('[data-screen="topic"] .pcard')].find(x => x.querySelector('h5').textContent.trim() === p);
+  const target = card || q('#tdprompts');
+  const y = target.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop - 16;
+  scrollToY(box, y, 700).then(() => { if (card) { card.classList.add('flash'); setTimeout(() => card.classList.remove('flash'), 1400); } });
+});
 
 // ---- heat map hover: highlight the prompt column + tooltip ----
 (function () {
