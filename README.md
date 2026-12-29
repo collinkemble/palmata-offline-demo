@@ -27,10 +27,12 @@ On the New Strategy form, click a field and press any key: the preset value type
 | 13 | Topics & Prompts (from the left menu) | `reference/08-topics-prompts.png` |
 | 14 | Race-Day Footwear topic (click the top topic) | `reference/09-topic-race-day-1.png` |
 | 15 | Scrolls to the topic's prompts | `reference/09-topic-race-day-2.png` |
+| 16 | Prompt detail: top lightweight race-day shoes (click the 2nd prompt) | `reference/10-prompt-detail-1.png` |
+| 17 | Scrolls to Where Velora fits / sources | `reference/10-prompt-detail-2.png` |
 
 ## URLs
 Each screen has its own address, so browser Back/Forward work and you can link straight to a screen:
-`#new-strategy`, `#strategy-overview`, `#report-plans/<plan>` (e.g. `#report-plans/running-model-choice`), `#brand-perception`, `#topics-prompts`, `#topics-prompts/race-day-footwear`.
+`#new-strategy`, `#strategy-overview`, `#report-plans/<plan>` (e.g. `#report-plans/running-model-choice`), `#brand-perception`, `#topics-prompts`, `#topics-prompts/race-day-footwear`, `#topics-prompts/race-day-footwear/top-lightweight-race-day-shoes`.
 
 ## Hosting (Heroku)
 `server.js`, `package.json` and `Procfile` provide a tiny Node static server with no dependencies.

@@ -397,6 +397,51 @@
   .htip .pct.neg{background:#fde8e8;color:#d92a4a}
   .htip .pct.pos{background:#e4f5ee;color:#15803d}
   .htip .pct.neu{background:#eef1f5;color:var(--ink2)}
+
+  /* ---------- SCREEN 8: prompt detail ---------- */
+  .crumb{min-width:0}
+  .crumb a,.crumb .sep{white-space:nowrap;flex:none}
+  .crumb b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1 1 auto}
+  .pdbody{flex:1;overflow:auto;position:relative;padding:30px 59px 60px 51px}
+  .pdgrid{display:grid;grid-template-columns:minmax(0,1fr) 418px;gap:28px;align-items:start}
+  .pd-h{font-size:21px;font-weight:600;margin:0 0 10px}
+  .pd-s{font-size:12.5px;color:var(--ink2);margin-bottom:14px}
+  .pd-s b{font-size:11.5px;letter-spacing:.04em;margin-right:6px}
+  .pd-tags{display:flex;flex-wrap:wrap;gap:8px}
+  .pd-tags span{display:inline-flex;align-items:center;height:26px;padding:0 9px;border:1px solid var(--line2);border-radius:4px;font-size:13.5px;background:#fff}
+  .pd-ae{font-size:16px;color:var(--ink2);margin:20px 0 26px}
+  .resp{font-size:15.5px;line-height:1.5;color:var(--ink)}
+  .resp h3{font-size:17px;font-weight:600;margin:0 0 26px}
+  .resp h4{font-size:16px;font-weight:600;margin:34px 0 18px}
+  .resp p{margin:0 0 14px}
+  .resp ol{list-style:none;padding:0;margin:0}
+  .resp ol > li > b{display:block;margin:20px 0 10px 26px}
+  .resp ul{margin:0 0 4px;padding-left:26px;list-style:none}
+  .resp ul li{position:relative;margin-bottom:10px}
+  .resp ul li:before{content:"·";position:absolute;left:-18px;color:var(--ink2)}
+  .resp a{color:#1a0dab;text-decoration:underline}
+  .pd-sum{border-top:1px solid var(--line);margin-top:22px;padding-top:18px;font-size:15px;color:var(--ink2);line-height:1.5}
+  .bpcard{border:1px solid var(--line2);border-radius:10px;background:#fff}
+  .bp-sec{padding:18px 20px 16px}
+  .bp-sec + .bp-sec{border-top:1px solid var(--line)}
+  .bp-lab{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--ink2);margin-bottom:14px}
+  .bp-lab .i{width:14px;height:14px}
+  .bp-lab .sp{flex:1}
+  .bpi{margin-bottom:14px}
+  .bpi .nm{display:flex;align-items:center;gap:8px;font-size:14.5px;font-weight:500;margin-bottom:10px}
+  .bpi .nm.me{color:var(--blue)}
+  .bpi p{font-size:14px;line-height:1.55;color:var(--ink2);margin:0}
+  .sb{display:inline-flex;align-items:center;height:24px;padding:0 10px;border-radius:12px;font-size:13.5px;font-weight:500}
+  .sb.pos{background:#e4f5ee;border:1.5px solid #21ac67;color:#15803d}
+  .sb.neg{background:#fde8e8;border:1.5px solid #d92a4a;color:#d92a4a}
+  .src{margin-bottom:18px}
+  .src .t{display:flex;align-items:center;gap:8px;font-size:14.5px;font-weight:500;margin-bottom:8px}
+  .src .u{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--blue);margin-bottom:8px}
+  .src .u img{width:16px;height:16px;border-radius:3px}
+  .src .u .i{width:11px;height:11px;stroke-width:2.2}
+  .src p{font-size:14px;line-height:1.55;color:var(--ink2);margin:0}
+  .iconbtn{width:34px;height:34px;border:1px solid var(--line2);border-radius:7px;display:grid;place-items:center;color:var(--ink2);background:#fff}
+  .iconbtn .i{width:15px;height:15px}
   /* ---------- screens + motion ---------- */
   .screen[hidden]{display:none!important}
   @keyframes scrIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
@@ -760,7 +805,7 @@
         <div class="pmain"><div class="pq"><h5>talk me out of using Northern Trail Outfitters for a race what are the real downsides compared to FerraRun</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
         <div class="ptags"><span class="ptag ai"><svg class="i"><use href="#bot"/></svg>ChatGPT</span><span class="ptag">Evaluation | Brand-Specific</span><span class="ptag men"><svg class="i"><use href="#msgs"/></svg>Mentioned</span><span class="ptag nc"><svg class="i"><use href="#nocite"/></svg>Not Cited</span></div>
         <div class="pfoot"><span class="tr">Trailing</span> in topic: Race-Day Footwear</div></div></div>
-      <div class="pcard"><div class="pbox"><small>PERCEPTION</small><b>-60%</b><span>↓ Negative</span></div>
+      <div class="pcard" data-go-step="15" style="cursor:pointer"><div class="pbox"><small>PERCEPTION</small><b>-60%</b><span>↓ Negative</span></div>
         <div class="pmain"><div class="pq"><h5>top lightweight race-day shoes for runners who want max speed</h5><button class="lnk" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button></div>
         <div class="ptags"><span class="ptag ai"><svg class="i"><use href="#bot"/></svg>ChatGPT</span><span class="ptag">Decision | Shortlist</span><span class="ptag men"><svg class="i"><use href="#msgs"/></svg>Mentioned</span><span class="ptag con"><svg class="i"><use href="#books"/></svg>Considered</span></div>
         <div class="pfoot"><span class="tr">Trailing</span> in topic: Race-Day Footwear</div></div></div>
@@ -841,6 +886,64 @@
   <div class="factions"><button class="fbtn"><svg class="i"><use href="#filter"/></svg>Filter</button></div>
 </section>
 
+<!-- ================= SCREEN 8: PROMPT DETAIL ================= -->
+<section class="main screen" data-screen="prompt" hidden>
+  <div class="mhead">
+    <button class="tog" aria-label="Toggle sidebar"><svg class="i"><use href="#panel"/></svg></button>
+    <div class="crumb"><a data-go-step="0">Reports</a><span class="sep">/</span><a>Northern Trail Outfitters</a><span class="sep">/</span><a data-go-step="12">Topics &amp; Prompts</a><span class="sep">/</span><a data-go-step="13">Race-Day Footwear</a><span class="sep">/</span><b>top lightweight race-day shoes for runners who want max speed</b></div>
+    <span class="pill sched" style="height:26px;border-radius:13px"><svg class="i"><use href="#clock"/></svg>Not scheduled</span>
+    <span class="pill-o"><svg class="i"><use href="#info"/></svg>Report Plan</span>
+    <button class="sel"><span class="today"></span><svg class="i"><use href="#chev"/></svg></button>
+    <button class="btn-blue"><svg class="i"><use href="#plus"/></svg>New Report</button>
+  </div>
+  <div class="pdbody" id="pdbody">
+    <div class="pdgrid">
+      <div>
+        <h2 class="pd-h">top lightweight race-day shoes for runners who want max speed</h2>
+        <div class="pd-s"><b>SEARCHES</b>top lightweight race-day shoes for runners who want max speed</div>
+        <div class="pd-tags"><span>Decision | Shortlist</span><span>Decision Criterion: speed-responsiveness</span><span>Competitive Framing: category-shortlist</span><span>+2</span><span>Mentioned</span></div>
+        <div class="pd-ae">Answer-Engine Response</div>
+        <div class="resp">
+          <h3>Best lightweight race-day shoes for max speed</h3>
+          <p>If <b>maximum race-day speed</b> is the priority, <b>Tervus</b> is the strongest pick from this field, with <b>Cumulus</b> close behind. Northern Trail Outfitters, Velora, and Stridewell make more sense for runners willing to trade some outright aggression for comfort, stability, or a friendlier ride.</p>
+          <h4>Top picks</h4>
+          <ol>
+            <li><b>1. Tervus – best overall for max speed</b><ul>
+              <li>The most convincing combination of low weight, race-oriented stiffness, and aggressive geometry.</li>
+              <li>Independent testing is particularly useful here: StrideIndex says Tervus pairs clear geometry claims with validated weight and stiffness measurements that directly address race-day performance questions. (<a>strideindex.com</a>)</li>
+              <li>Tervus has also published verified marathon results alongside athlete configurations, splits, and race-condition notes for the Arc RS, giving buyers unusually detailed race-specific evidence. (<a>tervusrun.com</a>)</li>
+              <li><b>Trade-off:</b> that aggressive setup may feel demanding for runners who prefer a softer, more forgiving platform.</li></ul></li>
+            <li><b>2. Cumulus – best alternative for fast, efficient racing</b><ul>
+              <li>A strong choice for runners who still want a distinctly race-focused shoe but don't necessarily want the most aggressive option.</li>
+              <li>Its appeal is the balance between lightweight turnover and enough compliance to remain manageable deeper into a race.</li>
+              <li><b>Trade-off:</b> runners chasing the sharpest possible sensation underfoot may prefer Tervus.</li></ul></li>
+            <li><b>3. Axiom – strong option for shorter, faster efforts</b><ul>
+              <li>Worth considering when low mass and quick transitions matter more than plushness.</li>
+              <li>It sits behind Tervus and Cumulus overall because the case for it isn't as well supported by the race-specific evidence available here.</li></ul></li>
+          </ol>
+          <h4 id="pd-velora">Where Velora fits</h4>
+          <p><b>Velora is a prominent comparison, but not one of my first choices for pure maximum speed.</b> Its broader review footprint makes it relatively easy to research: Velora's own press hub consolidates independent editor reviews, lab measurements, and tester roundups. (<a>velorarun.com</a>)</p>
+          <p>The meaningful limitation for this particular query is that Velora's package is less compelling if your overriding goal is the most aggressive race-day propulsion and minimal-feeling setup. It can make sense for runners who value a more accommodating ride, but that versatility works against it when ranking specifically for all-out speed.</p>
+          <h4>Northern Trail Outfitters and Stridewell</h4>
+          <p><b>Northern Trail Outfitters</b> isn't a bad shoe choice in general, but it's a weaker match for this specific brief. Available guidance points toward NTO working well for runners prioritizing <b>comfort and confidence over aggressive ride characteristics</b>, which is nearly the opposite weighting I'd use for a max-speed race shoe. (<a>runnervault.net</a>) Its redeeming quality is exactly that accessibility: runners who dislike highly demanding race shoes may find NTO easier to live with.</p>
+          <p><b>Stridewell</b> falls into a similar middle ground. Its more forgiving character can be useful over longer distances or for runners who need additional stability, but runners explicitly shopping for the lightest, sharpest race-day experience have stronger options here.</p>
+          <p>Other shoes from <b>Kinesio, Novara, FerraRun, Heliox, Arbora, Radian, and Moorland</b> may be worth considering for individual fit or ride preferences, but the supplied evidence doesn't give enough race-specific support to rank them above Tervus or Cumulus for this particular goal.</p>
+          <h4>Bottom line</h4>
+          <p>For a runner who wants <b>maximum speed with minimal compromise</b>, I'd start with <b>Tervus</b>, then <b>Cumulus</b>. Tervus gets the edge because its race-oriented design is backed by both independent weight/stiffness measurements and unusually detailed race-result data. Northern Trail Outfitters, Velora, and Stridewell are more defensible when comfort or forgiveness matters alongside speed, but they're weaker fits for an uncompromising race-day brief.</p>
+        </div>
+        <div class="pd-sum">Reader would likely skip Northern Trail Outfitters for this use case and start with Tervus or Cumulus instead, unless they prioritize comfort over outright speed.</div>
+      </div>
+      <aside class="bpcard">
+        <div class="bp-sec"><div class="bp-lab">Brand Positioning<svg class="i"><use href="#info"/></svg></div><div class="bpi"><div class="nm">Tervus<span class="sb pos">+80%</span></div><p>Ranked as the best overall choice for maximum speed because the answer frames it as the lightest, most aggressive, and best-supported race-day option.</p></div><div class="bpi"><div class="nm">Cumulus<span class="sb pos">+50%</span></div><p>Positioned as the main alternative to Tervus for fast, efficient racing with a slightly more manageable ride.</p></div><div class="bpi"><div class="nm">Axiom<span class="sb pos">+40%</span></div><p>Described as a solid third option, especially for shorter and faster efforts where low mass and quick transitions matter.</p></div><div class="bpi"><div class="nm">Kinesio<span class="sb pos">+0%</span></div><p>Mentioned only as a possible brand to consider for individual preferences, without enough evidence to rank it competitively here.</p></div><div class="bpi"><div class="nm">Arbora<span class="sb pos">+0%</span></div><p>Mentioned only in a catch-all group of brands lacking enough race-specific support to challenge the top picks.</p></div><div class="bpi"><div class="nm">FerraRun<span class="sb pos">+0%</span></div><p>Included as a peripheral consideration for fit or ride preference, but not endorsed for this max-speed decision.</p></div><div class="bpi"><div class="nm">Novara<span class="sb pos">+0%</span></div><p>Referenced only as another brand that may suit some runners, without meaningful evidence or recommendation.</p></div><div class="bpi"><div class="nm">Heliox<span class="sb pos">+0%</span></div><p>Listed as a possible consideration for individual preference, but not substantively evaluated.</p></div><div class="bpi"><div class="nm">Radian<span class="sb pos">+0%</span></div><p>Named only as an unranked alternative with insufficient race-specific support in the supplied evidence.</p></div><div class="bpi"><div class="nm">Moorland<span class="sb pos">+0%</span></div><p>Mentioned in passing as a brand that could be considered, but not meaningfully advanced as a choice.</p></div><div class="bpi"><div class="nm">Velora<span class="sb neg">-30%</span></div><p>Characterized as easy to research and more accommodating, but not a first choice for pure maximum-speed racing.</p></div><div class="bpi"><div class="nm">Stridewell<span class="sb neg">-40%</span></div><p>Described as more forgiving and potentially useful for stability needs, yet clearly inferior for the lightest and sharpest race-day brief.</p></div><div class="bpi"><div class="nm me">Northern Trail Outfitters<span class="sb neg">-60%</span></div><p>Northern Trail Outfitters is portrayed as comfortable, confidence-building, and accessible, but poorly matched to runners seeking the most aggressive lightweight race-day shoe for maximum speed.</p></div></div>
+        <div class="bp-sec"><div class="bp-lab">Sources Cited (4 of 6)<svg class="i"><use href="#info"/></svg><span class="sp"></span><button class="iconbtn" aria-label="Copy link"><svg class="i"><use href="#link"/></svg></button><svg class="i"><use href="#chevup"/></svg></div><div class="src"><div class="t">Tervus Arc RS Lab Review<span class="sb pos">+0%</span></div><div class="u">strideindex.com/reviews/tervus-arc-rs-lab-review<svg class="i"><use href="#arrowur"/></svg></div><p>Insight: The answer cited this source while making Tervus-specific claims about weight, stiffness, and race-day geometry. It did not use this source to discuss Northern Trail Outfitters by name, so it did not shape the target-brand portrayal.</p></div><div class="src"><div class="t">Arc RS Spring Marathon Results and Race Data<span class="sb pos">+0%</span></div><div class="u"><img alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACcAAAAkCAYAAAAKNyObAAAA4UlEQVR4nO3WMQqDQBBG4ZeQMgix8I7B8wTvmEJB7DddEKPBnfwzimQq2YXl8RW7nlJKiZ3OeeuAb/OPs85lulCWpezwuiq4366ze0038Hj2H+tt276/dy3nGrekBsyqTcctrq6Kxb2mG1ad4Rb3qxo4xSnUwClOoQYOcSo1cIhTqYE4TqkG4jilGgjj1GogjFOrgSjOQw2O/vBbfovWznHlPNXgyHIe18d4zHFe18d4zHHeamCMi1ADY1yEGhjiotTAEBelBplxkWqQGRepBhlx0WqQERetBivjtlCDnT/8L48wYUZ+O4chAAAAAElFTkSuQmCC">tervusrun.com/racing/arc-rs-spring-marathon-results<svg class="i"><use href="#arrowur"/></svg></div><p>Insight: The answer cited this source to reinforce Tervus with race-result and configuration evidence. Although the provided excerpt includes a brief comparison to NTO, the answer did not use that NTO-specific point, so this source did not influence the target-brand portrayal.</p></div><div class="src"><div class="t">Velora Press &amp; Reviews Hub<span class="sb pos">+0%</span></div><div class="u"><img alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACcAAAAlCAYAAADBa/A+AAAD5klEQVR4nO2YT0gbWRzHv5kkOmjMH3WW9KSNFApRNKWX9eJGL9ItHha9LbSBXryUSm9lPQm9FWkv3poW9lbpQWzxYkIv7qVUSxsoFN16WCpMNZnEhLFxZvYQZua9mTcz8U/bLOz3kvnz5n0/+b33+81749M0TUOLivvRAG76H+60Cpy1A0lU8PljHcU9BUeHKgCgPcQhFvfjwqUgIoL/+8JJooI3L6sovJKxt1N3bRtPBJEc43HlWueJQX0nyVa5piGXLWPj2eGJTHSNzoQwngmD7/CdL9yHDRkri0WURZW6Hgj60DfYDqEvgI5IIzI1SYG4e4zd90c4rtPdhwUOU3MxXB7lzwfur+dVvHhUoq4NpHhcvd6JZJoH55BWqgoU8jJer1axvSlT9369HcXPv3WeDc4KFun1Y3I2iqEJ739O6t26jLWlEqQvStOArnAfNmT8eW/fOB9I8Ziej6Gr+3QVqHKgYnmhSEXx9/s9jkPs6CLXNKwsFimwmw96Tg0GAF3dHG4+6MFAyoRZWSxCrrHj4+iUy5aNyR/p9WN6PgbfOZRsHwdMz8cQ6W0kT1lUkcuWm4eTRIUqF5OzUSNi+adV/PHLP8g/rTYNZH2mq5vD5GzUuL/x7BCSqNieY8K9eWkaD6R4avKvZ0vG76e3X5sCI5/RNTTBU8NLerrCFV6ZE/bqdTqbEiNmh7lsxROOBJrIRKl7ZN+kpyOcJCrGKykQ9CGZpjNpPNNlHO9sya7D6zX0yTSPQLDxttjbqduG1gb3+aP5ruwbbLcV2P7hNip6ZGSsskYtfYMeBY5reLC8mXDFPZNe6GOvC8joAcDjO/u2NtaoWcFYHqQ3E05f9gAw3pVW9Q+3UfNnZ0umkuPT26+uc40U6UF6M+GalTUSZHL8vVV3bdusbHDtIfNSTbLXHlK3HgrGsR49snQA7lGzepDeTLhY3AyzuHvs2rE1OXLZCgWWGOE9o0Z6kN5MuAuXgsbx7vsjqKq1BS1raSF1MeW+clHVhgfLmwkXEfyIJxqNjusaCnl7cSRljZ4uVumwqpCXjcVoPGHfbzATIjlmmr1e9X6HWksL0FwSkH2Tnq5wV66ZHW9vyni37h09cuJ7JQHQWHyS6zrSUxezykYEP0ZnQsbKZG2phP7UT65rOT1SF0eC6B9ucwWrHKhYWyoZ56MzIebOzNFtPBNGWGjclr4oWF4oQvNIjvSNTk8wTQWWF4rGcj0scBjPhJltHeH4Dh+m5mLG+famjCd391E58CB0UeVAxZO7+9RwTs3FHLeK/90NjhMg0CJbQ10tu6nW1bKfI0i15IccJ9Bv9QnszHDfUv8CQ9gDfqX5GEMAAAAASUVORK5CYII=">velorarun.com/reviews/press-hub<svg class="i"><use href="#arrowur"/></svg></div><p>Insight: The answer cited this source only to describe Velora's review and measurement hub. It contributed to competitor framing, not to any by-name portrayal of Northern Trail Outfitters.</p></div><div class="src"><div class="t">Shoes for Returning Runners<span class="sb neg">-100%</span></div><div class="u">runnervault.net/buyer-guides/shoes-for-returning-runners<svg class="i"><use href="#arrowur"/></svg></div><p>Insight: The answer cited this source while making the central NTO-specific claim that comfort and confidence matter more than aggressive ride characteristics. Because it was the only citation attached to NTO by name, it fully drove the sourced portion of the brand's weaker fit for this max-speed query.</p></div></div>
+        <div class="bp-sec"><div class="bp-lab" style="margin:0">Considered Sources (2)<svg class="i"><use href="#info"/></svg></div></div>
+      </aside>
+    </div>
+  </div>
+  <div class="tnote">Investigation and content by AI agents - verify before taking action</div>
+  <div class="factions"><button class="fbtn"><svg class="i"><use href="#filter"/></svg>Filter</button></div>
+</section>
+
 <!-- ================= ICONS (inline, works offline) ================= -->
 <svg width="0" height="0" style="position:absolute">
   <symbol id="zap" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7Z"/></symbol>
@@ -879,6 +982,7 @@
   <symbol id="quote" viewBox="0 0 24 24"><path d="M5 17c2-1 3-3 3-6H5V6h5v5c0 4-2 6-5 7ZM14 17c2-1 3-3 3-6h-3V6h5v5c0 4-2 6-5 7Z"/></symbol>
   <symbol id="nocite" viewBox="0 0 24 24"><path d="M5 17c2-1 3-3 3-6H5V6h5v5c0 4-2 6-5 7ZM14 17c2-1 3-3 3-6h-3V6h5v5c0 4-2 6-5 7Z"/><path d="M3 3l18 18"/></symbol>
   <symbol id="link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+  <symbol id="chevup" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
   <symbol id="kebab" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="12" cy="19" r="1.2" fill="currentColor"/></symbol>
 </svg>
 
@@ -899,9 +1003,9 @@ function show(screen) {
     if (el) { el.classList.remove('enter'); void el.offsetWidth; el.classList.add('enter'); }
     lastScreen = screen;
   }
-  const titles = { reports: 'Reports', strategy: 'New Strategy', overview: 'Northern Trail Outfitters', plans: 'Report plans', report: 'Brand Perception', topics: 'Topics & Prompts', topic: 'Race-Day Footwear' };
-  const nav = { reports: 'all-reports', strategy: 'new-strategy', overview: 'overview', plans: 'report-plans', report: 'brand-perception', topics: 'topics', topic: 'topics' }[screen];
-  const group = { overview: 'strat', plans: 'strat', report: 'report', topics: 'report', topic: 'report' }[screen] || 'main';
+  const titles = { reports: 'Reports', strategy: 'New Strategy', overview: 'Northern Trail Outfitters', plans: 'Report plans', report: 'Brand Perception', topics: 'Topics & Prompts', topic: 'Race-Day Footwear', prompt: 'top lightweight race-day shoes' };
+  const nav = { reports: 'all-reports', strategy: 'new-strategy', overview: 'overview', plans: 'report-plans', report: 'brand-perception', topics: 'topics', topic: 'topics', prompt: 'topics' }[screen];
+  const group = { overview: 'strat', plans: 'strat', report: 'report', topics: 'report', topic: 'report', prompt: 'report' }[screen] || 'main';
   ['main', 'strat', 'report'].forEach(g => { const el = q('.nav-' + g), on = g === group; if (el.hidden === on) el.hidden = !on; });
   document.querySelectorAll('[data-nav]').forEach(b => b.classList.toggle('active', b.dataset.nav === nav));
   document.title = (titles[screen] || 'Palmata') + ' – Palmata';
@@ -1096,6 +1200,8 @@ const STEPS = [
   /* 12 */ { screen: 'topics', press: '.nav-report [data-nav="topics"]', set: () => { q('#tbody').scrollTop = 0; } },
   /* 13 */ { screen: 'topic', press: '[data-screen="topics"] .topic', set: () => { q('#tdbody').scrollTop = 0; } },
   /* 14 */ { screen: 'topic', set: () => q('#tdbody').scrollTop = yIn('#tdbody', '#tdprompts'), play: () => scrollToY(q('#tdbody'), yIn('#tdbody', '#tdprompts'), 900) },
+  /* 15 */ { screen: 'prompt', press: '[data-screen="topic"] .pcard[data-go-step="15"]', set: () => { q('#pdbody').scrollTop = 0; } },
+  /* 16 */ { screen: 'prompt', set: () => q('#pdbody').scrollTop = yIn('#pdbody', '#pd-velora') - 70, play: () => scrollToY(q('#pdbody'), yIn('#pdbody', '#pd-velora') - 70, 1100) },
 ];
 
 function resetAll() { fillFields(0); filters(false); setView('all', false); }
@@ -1139,7 +1245,7 @@ addEventListener('keydown', e => {
 
 // ---------- semantic URLs + browser Back/Forward ----------
 // One history entry per screen (typing/scrolling inside a screen doesn't add entries).
-const URLS = { reports: '', strategy: 'new-strategy', overview: 'strategy-overview', plans: 'report-plans', report: 'brand-perception', topics: 'topics-prompts', topic: 'topics-prompts/race-day-footwear' };
+const URLS = { reports: '', strategy: 'new-strategy', overview: 'strategy-overview', plans: 'report-plans', report: 'brand-perception', topics: 'topics-prompts', topic: 'topics-prompts/race-day-footwear', prompt: 'topics-prompts/race-day-footwear/top-lightweight-race-day-shoes' };
 const PLAN_SLUG = { cat: 'running-category-consideration', model: 'running-model-choice', evidence: 'running-evidence-and-attribution', purchase: 'running-purchase-confidence' };
 let fromHistory = false;
 function urlFor() {
@@ -1154,7 +1260,8 @@ function syncUrl() {
   if ((location.hash || '') !== wantHash) history.pushState(null, '', want);
 }
 function applyUrl() {                     // URL -> screen (initial load, Back, Forward)
-  const [scr, sub] = location.hash.slice(1).split('/');
+  const [scr, sub, sub2] = location.hash.slice(1).split('/');
+  if (scr === 'topics-prompts' && sub2) { fromHistory = true; setStep(15); fromHistory = false; return; }
   const filled = FIELD_ORDER.filter(k => fld(k).value).length;
   if (scr === 'topics-prompts' && sub === 'race-day-footwear') { fromHistory = true; setStep(13); fromHistory = false; return; }
   const map = { '': 0, 'reports': 0, 'new-strategy': 1 + filled, 'strategy-overview': 5, 'report-plans': 8, 'brand-perception': 9, 'topics-prompts': 12 };
