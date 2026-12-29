@@ -308,6 +308,26 @@
   .fchip.on{background:#e7f2fd;border-color:var(--blue);color:var(--blue)}
   .addf{margin-top:12px;height:28px;padding:0 9px;border:1px solid var(--line2);border-radius:6px;font-size:13px;background:#fff}
   .addf:hover{background:#f1f3f6}
+
+  /* ---------- SCREEN 6: topics & prompts ---------- */
+  .tbody{flex:1;overflow:auto;position:relative;padding:24px 59px 60px 51px}
+  .tabsrow{display:flex;align-items:flex-end;gap:8px;border-bottom:2px solid #c3d2de}
+  .ttab{display:flex;align-items:center;gap:8px;height:44px;padding:0 16px;font-size:15px;color:var(--ink2);border-bottom:2px solid transparent;margin-bottom:-2px}
+  .ttab.on{color:var(--blue-d);border-bottom-color:var(--blue-d)}
+  .ttab:hover{color:var(--ink)}
+  .ttab.on:hover{color:var(--blue-d)}
+  .tsearch{margin-left:auto;margin-bottom:8px;width:398px}
+  .tsec{font-size:12.5px;color:#d92a4a;margin:20px 0 16px}
+  .tsec span{color:var(--ink2)}
+  .topic{display:block;width:100%;background:#f7f9fa;border:1.5px solid #dce5ec;border-radius:10px;padding:16px 16px 14px 12px;margin-bottom:12px;transition:border-color .15s,background .15s}
+  .topic:hover{border-color:var(--blue);background:#fff}
+  .topic h4{font-size:14.5px;font-weight:600;margin:0 0 8px}
+  .topic p{font-size:14px;line-height:1.5;color:var(--ink2);margin:0 0 10px}
+  .tt{display:flex;gap:8px}
+  .ttag{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 8px;border:1px solid var(--line2);border-radius:4px;background:#fff;font-size:13px;color:var(--ink)}
+  .ttag.hi{border-color:#d92a4a;color:var(--ink2)}
+  .ttag.hi .i{width:14px;height:14px;color:#d92a4a}
+  .tnote{position:absolute;left:0;right:0;bottom:0;height:34px;line-height:34px;background:#fff;text-align:center;font-size:12px;color:var(--ink2);pointer-events:none;z-index:1}
   /* ---------- screens + motion ---------- */
   .screen[hidden]{display:none!important}
   @keyframes scrIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
@@ -343,9 +363,9 @@
   </div>
   <div class="nav-report" hidden>
   <div class="slabel">REPORT</div>
-  <button class="sitem active" data-nav="brand-perception"><svg class="i"><use href="#eye"/></svg>Brand Perception</button>
+  <button class="sitem active" data-nav="brand-perception" data-go-step="9"><svg class="i"><use href="#eye"/></svg>Brand Perception</button>
   <button class="sitem"><svg class="i"><use href="#clip"/></svg>Strategic Analysis</button>
-  <button class="sitem"><svg class="i"><use href="#msgs"/></svg>Topics &amp; Prompts</button>
+  <button class="sitem" data-nav="topics" data-go-step="12"><svg class="i"><use href="#msgs"/></svg>Topics &amp; Prompts</button>
   <button class="sitem"><svg class="i"><use href="#globe"/></svg>Sources <span class="cnt">1168</span></button>
   <button class="sitem"><svg class="i"><use href="#steps"/></svg>Actions <span class="cnt">15</span></button>
   </div>
@@ -598,6 +618,34 @@
   </div>
 </section>
 
+<!-- ================= SCREEN 6: TOPICS & PROMPTS ================= -->
+<section class="main screen" data-screen="topics" hidden>
+  <div class="mhead">
+    <button class="tog" aria-label="Toggle sidebar"><svg class="i"><use href="#panel"/></svg></button>
+    <div class="crumb"><a data-go-step="0">Reports</a><span class="sep">/</span><a>Northern Trail Outfitters</a><span class="sep">/</span><b>Topics &amp; Prompts</b></div>
+    <span class="pill sched" style="height:26px;border-radius:13px"><svg class="i"><use href="#clock"/></svg>Not scheduled</span>
+    <span class="pill-o"><svg class="i"><use href="#info"/></svg>Report Plan</span>
+    <button class="sel"><span class="today"></span><svg class="i"><use href="#chev"/></svg></button>
+    <button class="btn-blue"><svg class="i"><use href="#plus"/></svg>New Report</button>
+  </div>
+  <div class="tbody" id="tbody">
+    <div class="tabsrow">
+      <button class="ttab on">Topics <span class="badge-n">12</span></button>
+      <button class="ttab">Prompts <span class="badge-n">360</span></button>
+      <div class="search tsearch"><svg class="i"><use href="#search"/></svg><input placeholder="Filter by brand, topic, prompt or keyword..."></div>
+    </div>
+    <div class="tsec">Trailing Competitors <span>(12)</span></div>
+      <button class="topic"><h4>Race-Day Footwear</h4><p>Race-day footwear is Northern Trail Outfitters’ weakest competitive position, with Cumulus leading as NTO is treated as unsuitable for speed-focused decisions.</p><div class="tt"><span class="ttag hi"><svg class="i"><use href="#warn"/></svg>High Opportunity</span><span class="ttag">Actions (1)</span><span class="ttag">Prompts (30)</span></div></button>
+      <button class="topic"><h4>Independent Reviews &amp; Comparisons</h4><p>Independent reviews and comparisons create a severe trust gap for Northern Trail Outfitters, where Velora leads and outside evidence strengthens doubts about NTO’s long-term performance.</p><div class="tt"><span class="ttag hi"><svg class="i"><use href="#warn"/></svg>High Opportunity</span><span class="ttag">Actions (1)</span><span class="ttag">Prompts (30)</span></div></button>
+      <button class="topic"><h4>Biomechanics Guidance</h4><p>Biomechanics guidance leaves Northern Trail Outfitters outside many expert-style recommendations, with Tervus leading on clearer support and runner-fit credibility.</p><div class="tt"><span class="ttag hi"><svg class="i"><use href="#warn"/></svg>High Opportunity</span><span class="ttag">Actions (2)</span><span class="ttag">Prompts (30)</span></div></button>
+      <button class="topic"><h4>Running Community Credibility</h4><p>Running community credibility remains a major weakness for Northern Trail Outfitters, as Cumulus and Velora earn stronger trust among runners discussing proven everyday performance.</p><div class="tt"><span class="ttag hi"><svg class="i"><use href="#warn"/></svg>High Opportunity</span><span class="ttag">Prompts (30)</span></div></button>
+      <button class="topic"><h4>Trail Running Shoes</h4><p>Trail running shoes are led by specialist Moorland, leaving Northern Trail Outfitters without a credible grip, protection, or terrain-specific position.</p><div class="tt"><span class="ttag hi"><svg class="i"><use href="#warn"/></svg>High Opportunity</span><span class="ttag">Actions (2)</span><span class="ttag">Prompts (30)</span></div></button>
+      <button class="topic"><h4>Long-Distance Training</h4><p>Long-distance training exposes Northern Trail Outfitters’ cushioning-longevity problem, allowing Cumulus to lead as the more dependable choice over extended mileage.</p><div class="tt"><span class="ttag hi"><svg class="i"><use href="#warn"/></svg>High Opportunity</span><span class="ttag">Actions (6)</span><span class="ttag">Prompts (30)</span></div></button>
+  </div>
+  <div class="tnote">Investigation and content by AI agents - verify before taking action</div>
+  <div class="factions"><button class="fbtn"><svg class="i"><use href="#filter"/></svg>Filter</button></div>
+</section>
+
 <!-- ================= ICONS (inline, works offline) ================= -->
 <svg width="0" height="0" style="position:absolute">
   <symbol id="zap" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7Z"/></symbol>
@@ -630,6 +678,7 @@
   <symbol id="eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
   <symbol id="clip" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h4"/></symbol>
   <symbol id="msgs" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4Z"/><path d="M8 9h8M8 12h5"/></symbol>
+  <symbol id="warn" viewBox="0 0 24 24"><path d="M12 4 2.5 20h19Z"/><path d="M12 10v4.5M12 17.5h.01"/></symbol>
   <symbol id="kebab" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="12" cy="19" r="1.2" fill="currentColor"/></symbol>
 </svg>
 
@@ -650,9 +699,9 @@ function show(screen) {
     if (el) { el.classList.remove('enter'); void el.offsetWidth; el.classList.add('enter'); }
     lastScreen = screen;
   }
-  const titles = { reports: 'Reports', strategy: 'New Strategy', overview: 'Northern Trail Outfitters', plans: 'Report plans', report: 'Brand Perception' };
-  const nav = { reports: 'all-reports', strategy: 'new-strategy', overview: 'overview', plans: 'report-plans', report: 'brand-perception' }[screen];
-  const group = { overview: 'strat', plans: 'strat', report: 'report' }[screen] || 'main';
+  const titles = { reports: 'Reports', strategy: 'New Strategy', overview: 'Northern Trail Outfitters', plans: 'Report plans', report: 'Brand Perception', topics: 'Topics & Prompts' };
+  const nav = { reports: 'all-reports', strategy: 'new-strategy', overview: 'overview', plans: 'report-plans', report: 'brand-perception', topics: 'topics' }[screen];
+  const group = { overview: 'strat', plans: 'strat', report: 'report', topics: 'report' }[screen] || 'main';
   ['main', 'strat', 'report'].forEach(g => { const el = q('.nav-' + g), on = g === group; if (el.hidden === on) el.hidden = !on; });
   document.querySelectorAll('[data-nav]').forEach(b => b.classList.toggle('active', b.dataset.nav === nav));
   document.title = (titles[screen] || 'Palmata') + ' – Palmata';
@@ -804,6 +853,7 @@ const STEPS = [
   /* 9 */ { screen: 'report', press: '[data-plan-card="cat"] [data-create-report]', set: () => { reportReady(true); filters(false); setView('all', false); }, play: () => { filters(false); setView('all', false); return reportReady(false); } },
   /* 10 */ { screen: 'report', press: '.fbtn', set: () => { filters(true); setView('all', false); } },
   /* 11 */ { screen: 'report', press: '.fchip[data-f="runner-community"]', set: () => { filters(true); setView('runner', false); }, play: () => { filters(true); return setView('runner', true); } },
+  /* 12 */ { screen: 'topics', press: '.nav-report [data-nav="topics"]', set: () => { q('#tbody').scrollTop = 0; } },
 ];
 
 function resetAll() { fillFields(0); filters(false); setView('all', false); }
@@ -847,7 +897,7 @@ addEventListener('keydown', e => {
 
 // ---------- semantic URLs + browser Back/Forward ----------
 // One history entry per screen (typing/scrolling inside a screen doesn't add entries).
-const URLS = { reports: '', strategy: 'new-strategy', overview: 'strategy-overview', plans: 'report-plans', report: 'brand-perception' };
+const URLS = { reports: '', strategy: 'new-strategy', overview: 'strategy-overview', plans: 'report-plans', report: 'brand-perception', topics: 'topics-prompts' };
 const PLAN_SLUG = { cat: 'running-category-consideration', model: 'running-model-choice', evidence: 'running-evidence-and-attribution', purchase: 'running-purchase-confidence' };
 let fromHistory = false;
 function urlFor() {
@@ -864,7 +914,7 @@ function syncUrl() {
 function applyUrl() {                     // URL -> screen (initial load, Back, Forward)
   const [scr, sub] = location.hash.slice(1).split('/');
   const filled = FIELD_ORDER.filter(k => fld(k).value).length;
-  const map = { '': 0, 'reports': 0, 'new-strategy': 1 + filled, 'strategy-overview': 5, 'report-plans': 8, 'brand-perception': 9 };
+  const map = { '': 0, 'reports': 0, 'new-strategy': 1 + filled, 'strategy-overview': 5, 'report-plans': 8, 'brand-perception': 9, 'topics-prompts': 12 };
   let step = map[scr] !== undefined ? map[scr] : 0;
   if (step === 1 + filled && step > 4) step = 4;
   fromHistory = true;
